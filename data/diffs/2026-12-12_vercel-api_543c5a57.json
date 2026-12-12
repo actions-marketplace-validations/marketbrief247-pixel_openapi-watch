@@ -1,0 +1,64 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-12T21:00:01.956Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 4,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/microfrontends/groups response:200.groups",
+      "detail": "Optional/new response property 'groups' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/microfrontends/groups response:200.maxMicrofrontendsGroupsPerTeam",
+      "detail": "Optional/new response property 'maxMicrofrontendsGroupsPerTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/microfrontends/groups response:200.maxMicrofrontendsPerGroup",
+      "detail": "Optional/new response property 'maxMicrofrontendsPerGroup' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/storage/stores/integration/direct response:200.store.resourceTokenMetadata",
+      "detail": "Optional/new response property 'resourceTokenMetadata' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/microfrontends/groups response:200.groups",
+      "detail": "Optional/new response property 'groups' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/microfrontends/groups response:200.maxMicrofrontendsGroupsPerTeam",
+      "detail": "Optional/new response property 'maxMicrofrontendsGroupsPerTeam' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/microfrontends/groups response:200.maxMicrofrontendsPerGroup",
+      "detail": "Optional/new response property 'maxMicrofrontendsPerGroup' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/storage/stores/integration/direct response:200.store.resourceTokenMetadata",
+      "detail": "Optional/new response property 'resourceTokenMetadata' added."
+    }
+  ]
+}
