@@ -132,6 +132,14 @@ export function buildSite(options = {}) {
           .join("\n");
 
   const metaDescription = `Daily automated OpenAPI & Swagger diff monitor tracking ${targets.length} major developer and SaaS APIs (${totalEndpoints.toLocaleString("en-US")} endpoints) for silent breaking changes.`;
+  const baseUrl = siteUrl.replace(/\/+$/, "");
+  const jsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "OpenAPI Watch",
+    url: `${baseUrl}/`,
+    description: metaDescription
+  });
 
   const html = `<!doctype html>
 <html lang="en">
@@ -140,11 +148,14 @@ export function buildSite(options = {}) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OpenAPI Watch — Silent API Breaking-Change Digest</title>
   <meta name="description" content="${escapeHtml(metaDescription)}">
+  <link rel="canonical" href="${escapeHtml(baseUrl)}/">
   <meta property="og:title" content="OpenAPI Watch — Silent API Breaking-Change Digest">
   <meta property="og:description" content="${escapeHtml(metaDescription)}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="${escapeHtml(siteUrl)}">
+  <meta property="og:url" content="${escapeHtml(baseUrl)}/">
   <link rel="alternate" type="application/rss+xml" title="OpenAPI Watch RSS" href="./rss.xml">
+  <link rel="alternate" type="application/feed+json" title="OpenAPI Watch JSON Feed" href="./feed.json">
+  <script type="application/ld+json">${jsonLd}</script>
   <style>
     :root { --bg: #0b1020; --card: #131a2e; --text: #e8ecf4; --muted: #9aa7c2; --accent: #4ea1ff; --border: #24304d; }
     * { box-sizing: border-box; }
@@ -213,8 +224,8 @@ export function buildSite(options = {}) {
 
     <section class="cta">
       <div>
-        <strong>Need Slack / Discord / Custom OpenAPI Alerts?</strong>
-        <div class="sub">Monitor private or vendor-specific OpenAPI URLs with instant breaking-change webhooks.</div>
+        <strong>OpenAPI Watch Pro ($19/mo or $99/yr): Custom Specs &amp; Slack/Discord Alerts</strong>
+        <div class="sub">Monitor private or vendor-specific OpenAPI URLs with instant breaking-change webhooks and AI migration briefs.</div>
       </div>
       <a class="cta-btn" href="https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request" rel="noopener noreferrer">Request Custom Monitor</a>
     </section>
@@ -317,7 +328,6 @@ ${rssItems}
     }))
   };
 
-  const baseUrl = siteUrl.replace(/\/+$/, "");
   const robotsTxt = `User-agent: *\nAllow: /\nSitemap: ${baseUrl}/sitemap.xml\n`;
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
