@@ -1,0 +1,28 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-13T23:02:16.420Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 1,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-rendering/crawl/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-rendering/crawl/{job_id}/records/{record_id}/{format}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-rendering/crawl/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-rendering/crawl/{job_id}/records/{record_id}/{format}' added."
+    }
+  ]
+}
