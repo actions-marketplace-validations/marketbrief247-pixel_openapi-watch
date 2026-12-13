@@ -6,6 +6,7 @@ import path from "node:path";
 import { diffOpenApiSpecs } from "../src/diff.mjs";
 import { buildSite } from "../src/build-site.mjs";
 import { enrichDiffsWithAi, loadUsageLedger } from "../src/enrich-ai.mjs";
+import { pollTargets } from "../src/poll.mjs";
 
 describe("OpenAPI Diff & Static Site Generator", () => {
   it("detects breaking changes vs non-breaking additions accurately", () => {
@@ -334,6 +335,61 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       assert.equal(feed.items.length, 2);
       assert.equal(feed.items[0].summary, "1 breaking change(s) detected.");
       assert.match(feed.items[1].summary, /AI Brief \(HIGH\):/);
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("retries transient network errors and 5xx responses during polling without retrying 404", async () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "openapi-watch-poll-retry-"));
+    try {
+      fs.mkdirSync(path.join(tmp, "config"), { recursive: true });
+      fs.writeFileSync(
+        path.join(tmp, "config", "targets.json"),
+        JSON.stringify({
+          poll_policy: { timeout_ms: 5000 },
+          targets: [
+            { id: "flaky-net", name: "Flaky Net API", spec_url: "https://example.com/net.json", docs_url: "https://example.com" },
+            { id: "flaky-503", name: "Flaky 503 API", spec_url: "https://example.com/503.json", docs_url: "https://example.com" },
+            { id: "missing-404", name: "Missing 404 API", spec_url: "https://example.com/404.json", docs_url: "https://example.com" }
+          ]
+        }),
+        "utf8"
+      );
+
+      const counts = { "flaky-net": 0, "flaky-503": 0, "missing-404": 0 };
+      const specBody = JSON.stringify({ openapi: "3.0.3", info: { version: "1.0.0" }, paths: {} });
+      const mockFetch = async (url) => {
+        if (url.endsWith("net.json")) {
+          counts["flaky-net"] += 1;
+          if (counts["flaky-net"] < 3) {
+            throw new Error("fetch failed");
+          }
+          return new Response(specBody, { status: 200, headers: { etag: "\"v1\"" } });
+        }
+        if (url.endsWith("503.json")) {
+          counts["flaky-503"] += 1;
+          if (counts["flaky-503"] === 1) {
+            return new Response("Service Unavailable", { status: 503 });
+          }
+          return new Response(specBody, { status: 200 });
+        }
+        counts["missing-404"] += 1;
+        return new Response("Not Found", { status: 404 });
+      };
+
+      const out = await pollTargets({ rootDir: tmp, fetchFn: mockFetch, maxAttempts: 3, retryDelayMs: 0 });
+      assert.equal(counts["flaky-net"], 3);
+      assert.equal(counts["flaky-503"], 2);
+      assert.equal(counts["missing-404"], 1);
+      assert.deepEqual(
+        out.results.map((r) => ({ id: r.id, status: r.status })),
+        [
+          { id: "flaky-net", status: "baseline_saved" },
+          { id: "flaky-503", status: "baseline_saved" },
+          { id: "missing-404", status: "http_error" }
+        ]
+      );
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }

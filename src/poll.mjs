@@ -36,6 +36,35 @@ function readJsonSafe(filePath, fallback) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
 }
 
+async function sleep(ms) {
+  if (ms <= 0) return;
+  await new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function fetchWithRetry(fetchFn, url, headers, timeoutMs, maxAttempts = 3, retryDelayMs = 1500) {
+  let lastErr = null;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const res = await fetchFn(url, { headers, signal: controller.signal });
+      const retryableStatus = res.status === 429 || res.status >= 500;
+      if (!retryableStatus || attempt >= maxAttempts) {
+        return res;
+      }
+    } catch (err) {
+      lastErr = err;
+      if (attempt >= maxAttempts) {
+        throw err;
+      }
+    } finally {
+      clearTimeout(timer);
+    }
+    await sleep(retryDelayMs * attempt);
+  }
+  throw lastErr || new Error("fetch failed");
+}
+
 /**
  * Poll configured targets politely using ETag / Last-Modified headers,
  * saving new snapshots and computing structural OpenAPI diffs.
@@ -47,6 +76,8 @@ export async function pollTargets(options = {}) {
   const diffsDir = path.join(rootDir, "data", "diffs");
   const statePath = path.join(rootDir, "data", "state.json");
   const fetchFn = options.fetchFn || globalThis.fetch;
+  const maxAttempts = options.maxAttempts ?? 3;
+  const retryDelayMs = options.retryDelayMs ?? 1500;
 
   fs.mkdirSync(snapshotsDir, { recursive: true });
   fs.mkdirSync(diffsDir, { recursive: true });
@@ -65,10 +96,7 @@ export async function pollTargets(options = {}) {
     if (prevState.lastModified) headers["If-Modified-Since"] = prevState.lastModified;
 
     try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
-      const res = await fetchFn(target.spec_url, { headers, signal: controller.signal });
-      clearTimeout(timer);
+      const res = await fetchWithRetry(fetchFn, target.spec_url, headers, timeoutMs, maxAttempts, retryDelayMs);
 
       if (res.status === 304) {
         let extra = {};
