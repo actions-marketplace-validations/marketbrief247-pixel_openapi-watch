@@ -197,6 +197,7 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       const html = fs.readFileSync(path.join(tmp, "site", "index.html"), "utf8");
       assert.match(html, /Demo API/);
       assert.match(html, /DELETE \/v1\/old/);
+      assert.match(html, /https:\/\/buy\.polar\.sh\/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8/);
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
