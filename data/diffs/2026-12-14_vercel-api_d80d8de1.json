@@ -1,0 +1,352 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-14T21:00:02.306Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 28,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/networking/networks/{networkId}/privatelink/endpoints",
+      "detail": "New endpoint operation 'POST /v1/networking/networks/{networkId}/privatelink/endpoints' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/networking/networks/{networkId}/privatelink/endpoints",
+      "detail": "New endpoint operation 'GET /v1/networking/networks/{networkId}/privatelink/endpoints' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}",
+      "detail": "New endpoint operation 'GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}",
+      "detail": "New endpoint operation 'PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}",
+      "detail": "New endpoint operation 'DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v2/projects/{idOrName}/rolling-release",
+      "detail": "New endpoint operation 'GET /v2/projects/{idOrName}/rolling-release' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v2/projects/{idOrName}/rolling-release/{releaseId}/stages/{stageIndex}/health-checks",
+      "detail": "New endpoint operation 'GET /v2/projects/{idOrName}/rolling-release/{releaseId}/stages/{stageIndex}/health-checks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/firewall/team-config",
+      "detail": "New endpoint operation 'GET /v1/security/firewall/team-config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v1/security/firewall/team-config",
+      "detail": "New endpoint operation 'PUT /v1/security/firewall/team-config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/security/firewall/team-config",
+      "detail": "New endpoint operation 'PATCH /v1/security/firewall/team-config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/firewall/team-config/projects",
+      "detail": "New endpoint operation 'GET /v1/security/firewall/team-config/projects' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/firewall/team-config/{configVersion}",
+      "detail": "New endpoint operation 'GET /v1/security/firewall/team-config/{configVersion}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/security/firewall/team-config/{configVersion}",
+      "detail": "New endpoint operation 'PATCH /v1/security/firewall/team-config/{configVersion}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/security/firewall/team-config/{configVersion}",
+      "detail": "New endpoint operation 'DELETE /v1/security/firewall/team-config/{configVersion}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/firewall/team-config/{configVersion}/activate",
+      "detail": "New endpoint operation 'POST /v1/security/firewall/team-config/{configVersion}/activate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/config",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v1/security/page-integrity/config",
+      "detail": "New endpoint operation 'PUT /v1/security/page-integrity/config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/config/script-src-preview",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/config/script-src-preview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/inventory/clear",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/inventory/clear' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/security/page-integrity/inventory",
+      "detail": "New endpoint operation 'DELETE /v1/security/page-integrity/inventory' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/resources",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/resources' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/resources/connect-src/pattern-suggestions",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/resources/connect-src/pattern-suggestions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/resources/script-src/pattern-suggestions",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/resources/script-src/pattern-suggestions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/approve",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/approve' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/reject",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/reject' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/approve/batch",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/approve/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/reject/batch",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/reject/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/delete/batch",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/delete/batch' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/networking/networks/{networkId}/privatelink/endpoints",
+      "detail": "New endpoint operation 'POST /v1/networking/networks/{networkId}/privatelink/endpoints' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/networking/networks/{networkId}/privatelink/endpoints",
+      "detail": "New endpoint operation 'GET /v1/networking/networks/{networkId}/privatelink/endpoints' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}",
+      "detail": "New endpoint operation 'GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}",
+      "detail": "New endpoint operation 'PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}",
+      "detail": "New endpoint operation 'DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v2/projects/{idOrName}/rolling-release",
+      "detail": "New endpoint operation 'GET /v2/projects/{idOrName}/rolling-release' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v2/projects/{idOrName}/rolling-release/{releaseId}/stages/{stageIndex}/health-checks",
+      "detail": "New endpoint operation 'GET /v2/projects/{idOrName}/rolling-release/{releaseId}/stages/{stageIndex}/health-checks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/firewall/team-config",
+      "detail": "New endpoint operation 'GET /v1/security/firewall/team-config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v1/security/firewall/team-config",
+      "detail": "New endpoint operation 'PUT /v1/security/firewall/team-config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/security/firewall/team-config",
+      "detail": "New endpoint operation 'PATCH /v1/security/firewall/team-config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/firewall/team-config/projects",
+      "detail": "New endpoint operation 'GET /v1/security/firewall/team-config/projects' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/firewall/team-config/{configVersion}",
+      "detail": "New endpoint operation 'GET /v1/security/firewall/team-config/{configVersion}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/security/firewall/team-config/{configVersion}",
+      "detail": "New endpoint operation 'PATCH /v1/security/firewall/team-config/{configVersion}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/security/firewall/team-config/{configVersion}",
+      "detail": "New endpoint operation 'DELETE /v1/security/firewall/team-config/{configVersion}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/firewall/team-config/{configVersion}/activate",
+      "detail": "New endpoint operation 'POST /v1/security/firewall/team-config/{configVersion}/activate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/config",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v1/security/page-integrity/config",
+      "detail": "New endpoint operation 'PUT /v1/security/page-integrity/config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/config/script-src-preview",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/config/script-src-preview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/inventory/clear",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/inventory/clear' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /v1/security/page-integrity/inventory",
+      "detail": "New endpoint operation 'DELETE /v1/security/page-integrity/inventory' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/resources",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/resources' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/resources/connect-src/pattern-suggestions",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/resources/connect-src/pattern-suggestions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/security/page-integrity/resources/script-src/pattern-suggestions",
+      "detail": "New endpoint operation 'GET /v1/security/page-integrity/resources/script-src/pattern-suggestions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/approve",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/approve' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/reject",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/reject' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/approve/batch",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/approve/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/reject/batch",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/reject/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/security/page-integrity/resources/delete/batch",
+      "detail": "New endpoint operation 'POST /v1/security/page-integrity/resources/delete/batch' added."
+    }
+  ]
+}

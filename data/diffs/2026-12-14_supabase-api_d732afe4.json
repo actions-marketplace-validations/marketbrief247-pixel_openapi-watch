@@ -1,0 +1,112 @@
+{
+  "targetId": "supabase-api",
+  "targetName": "Supabase Management API",
+  "category": "Database",
+  "docsUrl": "https://supabase.com/docs/reference/api/introduction",
+  "detectedAt": "2026-12-14T21:00:02.306Z",
+  "prevVersion": "1.0.0",
+  "nextVersion": "1.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 8,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/projects/{ref}/analytics/endpoints/metrics (query:instance_id)",
+      "detail": "Optional parameter 'instance_id' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/projects/{ref}/functions (query:source_sha256)",
+      "detail": "Optional parameter 'source_sha256' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{ref}/functions response:201.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/projects/{ref}/functions/deploy (query:forceBundle)",
+      "detail": "Optional parameter 'forceBundle' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{ref}/functions/deploy response:201.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/projects/{ref}/functions/{function_slug} response:200.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /v1/projects/{ref}/functions/{function_slug} (query:source_sha256)",
+      "detail": "Optional parameter 'source_sha256' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{ref}/functions/{function_slug} response:200.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/projects/{ref}/analytics/endpoints/metrics (query:instance_id)",
+      "detail": "Optional parameter 'instance_id' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/projects/{ref}/functions (query:source_sha256)",
+      "detail": "Optional parameter 'source_sha256' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{ref}/functions response:201.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/projects/{ref}/functions/deploy (query:forceBundle)",
+      "detail": "Optional parameter 'forceBundle' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{ref}/functions/deploy response:201.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/projects/{ref}/functions/{function_slug} response:200.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /v1/projects/{ref}/functions/{function_slug} (query:source_sha256)",
+      "detail": "Optional parameter 'source_sha256' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{ref}/functions/{function_slug} response:200.source_sha256",
+      "detail": "Optional/new response property 'source_sha256' added."
+    }
+  ]
+}

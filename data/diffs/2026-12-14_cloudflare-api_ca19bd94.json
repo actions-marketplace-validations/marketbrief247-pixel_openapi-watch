@@ -1,0 +1,431 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-14T21:00:02.306Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 5,
+  "nonBreakingCount": 28,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PUT /accounts/{account_id}/resource-library/applications/{id}/tags",
+      "detail": "Endpoint operation 'PUT /accounts/{account_id}/resource-library/applications/{id}/tags' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /v1/verify",
+      "detail": "Endpoint operation 'POST /v1/verify' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /v2/domainTemplates/providers/{provider}/services/{service}",
+      "detail": "Endpoint operation 'GET /v2/domainTemplates/providers/{provider}/services/{service}' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /v2/provconf/{provider}/{service}/{account}",
+      "detail": "Endpoint operation 'GET /v2/provconf/{provider}/{service}/{account}' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /v2/{domain}/settings",
+      "detail": "Endpoint operation 'GET /v2/{domain}/settings' was removed."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/create requestBody.datasetAttributes",
+      "detail": "Optional/new request property 'datasetAttributes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions (query:flagConfigEtag)",
+      "detail": "Optional parameter 'flagConfigEtag' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions (header:Flagship-Event-Stream)",
+      "detail": "Optional parameter 'Flagship-Event-Stream' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions response:200.eventStreams",
+      "detail": "Optional/new response property 'eventStreams' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions response:200.metadata",
+      "detail": "Optional/new response property 'metadata' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/flags requestBody.public",
+      "detail": "Optional/new request property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/flags response:201.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} response:200.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} requestBody.public",
+      "detail": "Optional/new request property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} response:200.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} requestBody.public",
+      "detail": "Optional/new request property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} response:200.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags (query:flagConfigEtag)",
+      "detail": "Optional parameter 'flagConfigEtag' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags (header:Flagship-Event-Stream)",
+      "detail": "Optional parameter 'Flagship-Event-Stream' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags response:200.eventStreams",
+      "detail": "Optional/new response property 'eventStreams' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags response:200.metadata",
+      "detail": "Optional/new response property 'metadata' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/sfu_apps",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/sfu_apps' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/realtime/sfu_apps",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/realtime/sfu_apps' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/realtime/sfu_apps/{app_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/realtime/sfu_apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/sfu_apps/{app_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/sfu_apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/realtime/sfu_apps/{app_id}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/realtime/sfu_apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/turn_keys",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/turn_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/realtime/turn_keys",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/realtime/turn_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/realtime/turn_keys/{key_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/realtime/turn_keys/{key_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/turn_keys/{key_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/turn_keys/{key_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/realtime/turn_keys/{key_id}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/realtime/turn_keys/{key_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /dns/domainconnect/v2/domainTemplates/providers/{provider}/services/{service}",
+      "detail": "New endpoint operation 'GET /dns/domainconnect/v2/domainTemplates/providers/{provider}/services/{service}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /dns/domainconnect/v2/{domain}/settings",
+      "detail": "New endpoint operation 'GET /dns/domainconnect/v2/{domain}/settings' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PUT /accounts/{account_id}/resource-library/applications/{id}/tags",
+      "detail": "Endpoint operation 'PUT /accounts/{account_id}/resource-library/applications/{id}/tags' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /v1/verify",
+      "detail": "Endpoint operation 'POST /v1/verify' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /v2/domainTemplates/providers/{provider}/services/{service}",
+      "detail": "Endpoint operation 'GET /v2/domainTemplates/providers/{provider}/services/{service}' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /v2/provconf/{provider}/{service}/{account}",
+      "detail": "Endpoint operation 'GET /v2/provconf/{provider}/{service}/{account}' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /v2/{domain}/settings",
+      "detail": "Endpoint operation 'GET /v2/{domain}/settings' was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/create requestBody.datasetAttributes",
+      "detail": "Optional/new request property 'datasetAttributes' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions (query:flagConfigEtag)",
+      "detail": "Optional parameter 'flagConfigEtag' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions (header:Flagship-Event-Stream)",
+      "detail": "Optional parameter 'Flagship-Event-Stream' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions response:200.eventStreams",
+      "detail": "Optional/new response property 'eventStreams' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/definitions response:200.metadata",
+      "detail": "Optional/new response property 'metadata' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/flags requestBody.public",
+      "detail": "Optional/new request property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/flags response:201.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} response:200.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} requestBody.public",
+      "detail": "Optional/new request property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} response:200.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} requestBody.public",
+      "detail": "Optional/new request property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/flagship/apps/{app_id}/flags/{flag_key} response:200.result.public",
+      "detail": "Optional/new response property 'public' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags (query:flagConfigEtag)",
+      "detail": "Optional parameter 'flagConfigEtag' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags (header:Flagship-Event-Stream)",
+      "detail": "Optional parameter 'Flagship-Event-Stream' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags response:200.eventStreams",
+      "detail": "Optional/new response property 'eventStreams' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/flagship/apps/{app_id}/ofrep/v1/evaluate/flags response:200.metadata",
+      "detail": "Optional/new response property 'metadata' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/sfu_apps",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/sfu_apps' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/realtime/sfu_apps",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/realtime/sfu_apps' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/realtime/sfu_apps/{app_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/realtime/sfu_apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/sfu_apps/{app_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/sfu_apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/realtime/sfu_apps/{app_id}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/realtime/sfu_apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/turn_keys",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/turn_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/realtime/turn_keys",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/realtime/turn_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/realtime/turn_keys/{key_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/realtime/turn_keys/{key_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/realtime/turn_keys/{key_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/realtime/turn_keys/{key_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/realtime/turn_keys/{key_id}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/realtime/turn_keys/{key_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /dns/domainconnect/v2/domainTemplates/providers/{provider}/services/{service}",
+      "detail": "New endpoint operation 'GET /dns/domainconnect/v2/domainTemplates/providers/{provider}/services/{service}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /dns/domainconnect/v2/{domain}/settings",
+      "detail": "New endpoint operation 'GET /dns/domainconnect/v2/{domain}/settings' added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-14T21:00:23.250Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "The OpenAPI spec removes five operations without changing the 4.0.0 version. Regenerated clients may lose those methods, and existing calls may fail if the routes were also removed at runtime; the diff does not identify replacements.",
+    "summaryJa": "バージョンは 4.0.0 のままですが、OpenAPI 仕様から 5 つの操作が削除されました。クライアントを再生成すると該当メソッドがなくなる可能性があり、実際の API でもルートが廃止されていれば既存の呼び出しは失敗します。",
+    "impactedUseCases": [
+      "Updating resource-library application tags",
+      "Submitting verification requests",
+      "Reading provider/service templates, provisioning config, or domain settings"
+    ],
+    "migrationSteps": [
+      "Search application code and automation for all five removed routes and their generated SDK methods.",
+      "Confirm runtime availability and supported replacements with Cloudflare before changing callers.",
+      "Migrate and integration-test affected workflows; if no replacement exists, disable the workflow with a clear error rather than silently skipping it."
+    ],
+    "codeExample": "// Before: read settings from the removed route.\nconst settings = await request(`/v2/${encodeURIComponent(domain)}/settings`);\n\n// After: use an app adapter backed by a confirmed replacement, if available.\nconst settings = await domainSettingsAdapter.get(domain);"
+  }
+}

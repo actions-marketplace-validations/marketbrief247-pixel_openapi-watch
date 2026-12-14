@@ -3,8 +3,36 @@
   <channel>
     <title>OpenAPI Watch — Silent Breaking-Change Digest</title>
     <link>https://marketbrief247-pixel.github.io/openapi-watch</link>
-    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,333 endpoints) for silent breaking changes.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 23:02:29 GMT</lastBuildDate>
+    <description>Daily automated OpenAPI &amp; Swagger diff monitor tracking 22 major developer and SaaS APIs (11,374 endpoints) for silent breaking changes.</description>
+    <lastBuildDate>Mon, 14 Dec 2026 21:00:23 GMT</lastBuildDate>
+    <item>
+      <title>Vercel REST API: 0 breaking, 28 non-breaking change(s)</title>
+      <link>https://vercel.com/docs/rest-api</link>
+      <guid isPermaLink="false">vercel-api-2026-12-14T21:00:02.306Z</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
+      <description>[NON_BREAKING] POST /v1/networking/networks/{networkId}/privatelink/endpoints: New endpoint operation &#39;POST /v1/networking/networks/{networkId}/privatelink/endpoints&#39; added. | [NON_BREAKING] GET /v1/networking/networks/{networkId}/privatelink/endpoints: New endpoint operation &#39;GET /v1/networking/networks/{networkId}/privatelink/endpoints&#39; added. | [NON_BREAKING] GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}: New endpoint operation &#39;GET /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}&#39; added. | [NON_BREAKING] PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}: New endpoint operation &#39;PATCH /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}&#39; added. | [NON_BREAKING] DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}: New endpoint operation &#39;DELETE /v1/networking/networks/{networkId}/privatelink/endpoints/{endpointId}&#39; added.</description>
+    </item>
+    <item>
+      <title>Supabase Management API: 0 breaking, 8 non-breaking change(s)</title>
+      <link>https://supabase.com/docs/reference/api/introduction</link>
+      <guid isPermaLink="false">supabase-api-2026-12-14T21:00:02.306Z</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
+      <description>[NON_BREAKING] GET /v1/projects/{ref}/analytics/endpoints/metrics (query:instance_id): Optional parameter &#39;instance_id&#39; (query) added. | [NON_BREAKING] POST /v1/projects/{ref}/functions (query:source_sha256): Optional parameter &#39;source_sha256&#39; (query) added. | [NON_BREAKING] POST /v1/projects/{ref}/functions response:201.source_sha256: Optional/new response property &#39;source_sha256&#39; added. | [NON_BREAKING] POST /v1/projects/{ref}/functions/deploy (query:forceBundle): Optional parameter &#39;forceBundle&#39; (query) added. | [NON_BREAKING] POST /v1/projects/{ref}/functions/deploy response:201.source_sha256: Optional/new response property &#39;source_sha256&#39; added.</description>
+    </item>
+    <item>
+      <title>GitHub REST API: 0 breaking, 8 non-breaking change(s)</title>
+      <link>https://docs.github.com/en/rest</link>
+      <guid isPermaLink="false">github-rest-2026-12-14T21:00:02.306Z</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
+      <description>[NON_BREAKING] GET /organizations/{org}/settings/billing/budgets/{budget_id} response:200.budget_thresholds: Optional/new response property &#39;budget_thresholds&#39; added. | [NON_BREAKING] GET /organizations/{org}/settings/billing/budgets/{budget_id} response:200.has_next_page: Optional/new response property &#39;has_next_page&#39; added. | [NON_BREAKING] POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes: New endpoint operation &#39;POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts: New endpoint operation &#39;GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts&#39; added. | [NON_BREAKING] GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}: New endpoint operation &#39;GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}&#39; added.</description>
+    </item>
+    <item>
+      <title>Cloudflare API: 5 breaking, 28 non-breaking change(s)</title>
+      <link>https://developers.cloudflare.com/api/</link>
+      <guid isPermaLink="false">cloudflare-api-2026-12-14T21:00:02.306Z</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:02 GMT</pubDate>
+      <description>AI Brief (HIGH): The OpenAPI spec removes five operations without changing the 4.0.0 version. Regenerated clients may lose those methods, and existing calls may fail if the routes were also removed at runtime; the diff does not identify replacements. — [BREAKING] PUT /accounts/{account_id}/resource-library/applications/{id}/tags: Endpoint operation &#39;PUT /accounts/{account_id}/resource-library/applications/{id}/tags&#39; was removed. | [BREAKING] POST /v1/verify: Endpoint operation &#39;POST /v1/verify&#39; was removed. | [BREAKING] GET /v2/domainTemplates/providers/{provider}/services/{service}: Endpoint operation &#39;GET /v2/domainTemplates/providers/{provider}/services/{service}&#39; was removed. | [BREAKING] GET /v2/provconf/{provider}/{service}/{account}: Endpoint operation &#39;GET /v2/provconf/{provider}/{service}/{account}&#39; was removed. | [BREAKING] GET /v2/{domain}/settings: Endpoint operation &#39;GET /v2/{domain}/settings&#39; was removed.</description>
+    </item>
     <item>
       <title>OpenAI API (YAML hash monitor): 0 breaking, 0 non-breaking change(s)</title>
       <link>https://platform.openai.com/docs/api-reference</link>
