@@ -14,6 +14,10 @@ function escapeHtml(str) {
     .replace(/'/g, "&#39;");
 }
 
+function diffAnchorId(diff, idx) {
+  return `diff-${String(diff?.targetId || idx).replace(/[^a-zA-Z0-9_-]/g, "")}-${idx}`;
+}
+
 /**
  * Build static site/ and docs/ (index.html, rss.xml, feed.json) from recorded diffs, targets, and state.json.
  */
@@ -88,7 +92,7 @@ export function buildSite(options = {}) {
             const silentBadge = isSilentBreaking
               ? ` <span class="badge badge-silent">SILENT BREAKING (no version bump: ${escapeHtml(d.nextVersion)})</span>`
               : "";
-            const anchorId = `diff-${String(d.targetId || idx).replace(/[^a-zA-Z0-9_-]/g, "")}-${idx}`;
+            const anchorId = diffAnchorId(d, idx);
             const searchText = escapeHtml(
               `${d.targetName || d.targetId} ${d.category || ""} ${ordered.map((c) => c.location).join(" ")}`.toLowerCase()
             );
@@ -288,16 +292,18 @@ export function buildSite(options = {}) {
 `;
 
   const rssItems = diffs
-    .map((d) => {
+    .map((d, idx) => {
+      const permalink = `${baseUrl}/#${diffAnchorId(d, idx)}`;
       const title = `${d.targetName || d.targetId}: ${d.breakingCount} breaking, ${d.nonBreakingCount} non-breaking change(s)`;
       const changesDesc = (d.breaking || []).concat(d.nonBreaking || []).slice(0, 5).map((c) => `[${c.severity}] ${c.location}: ${c.detail}`).join(" | ");
       const aiPrefix = d.aiAnalysis?.summaryEn
         ? `AI Brief (${d.aiAnalysis.riskLevel || "MEDIUM"}): ${d.aiAnalysis.summaryEn} — `
         : "";
-      const desc = `${aiPrefix}${changesDesc}`;
+      const docsSuffix = d.docsUrl ? ` (Docs: ${d.docsUrl})` : "";
+      const desc = `${aiPrefix}${changesDesc}${docsSuffix}`;
       return `    <item>
       <title>${escapeHtml(title)}</title>
-      <link>${escapeHtml(d.docsUrl || siteUrl)}</link>
+      <link>${escapeHtml(permalink)}</link>
       <guid isPermaLink="false">${escapeHtml(`${d.targetId}-${d.detectedAt}`)}</guid>
       <pubDate>${new Date(d.detectedAt).toUTCString()}</pubDate>
       <description>${escapeHtml(desc)}</description>
@@ -323,10 +329,11 @@ ${rssItems}
     home_page_url: siteUrl,
     feed_url: `${siteUrl}/feed.json`,
     updated_at: generatedAt,
-    items: diffs.map((d) => ({
+    items: diffs.map((d, idx) => ({
       id: `${d.targetId}-${d.detectedAt}`,
       title: `${d.targetName || d.targetId}: ${d.breakingCount} breaking, ${d.nonBreakingCount} non-breaking`,
-      url: d.docsUrl || siteUrl,
+      url: `${baseUrl}/#${diffAnchorId(d, idx)}`,
+      ...(d.docsUrl ? { external_url: d.docsUrl } : {}),
       date_published: d.detectedAt,
       summary: d.aiAnalysis?.summaryEn
         ? `AI Brief (${d.aiAnalysis.riskLevel || "MEDIUM"}): ${d.aiAnalysis.summaryEn} — ${d.breakingCount} breaking change(s) detected.`

@@ -196,9 +196,14 @@ describe("OpenAPI Diff & Static Site Generator", () => {
       assert.ok(fs.existsSync(path.join(tmp, "site", "feed.json")));
 
       const html = fs.readFileSync(path.join(tmp, "site", "index.html"), "utf8");
+      const rss = fs.readFileSync(path.join(tmp, "site", "rss.xml"), "utf8");
+      const feed = JSON.parse(fs.readFileSync(path.join(tmp, "site", "feed.json"), "utf8"));
       assert.match(html, /Demo API/);
       assert.match(html, /DELETE \/v1\/old/);
       assert.match(html, /https:\/\/buy\.polar\.sh\/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8/);
+      assert.match(rss, /<link>https:\/\/marketbrief247-pixel\.github\.io\/openapi-watch\/#diff-demo-0<\/link>/);
+      assert.equal(feed.items[0].url, "https://marketbrief247-pixel.github.io/openapi-watch/#diff-demo-0");
+      assert.equal(feed.items[0].external_url, "https://example.com");
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
