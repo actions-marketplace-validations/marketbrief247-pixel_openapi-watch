@@ -1,0 +1,148 @@
+{
+  "targetId": "twilio-verify",
+  "targetName": "Twilio Verify API v2",
+  "category": "Communications",
+  "docsUrl": "https://www.twilio.com/docs/verify/api",
+  "detectedAt": "2026-12-15T21:00:02.315Z",
+  "prevVersion": "1.0.0",
+  "nextVersion": "1.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 11,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v2/Services/{ServiceSid}/AitProtection/{Channel}",
+      "detail": "New endpoint operation 'GET /v2/Services/{ServiceSid}/AitProtection/{Channel}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}",
+      "detail": "New endpoint operation 'PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services requestBody.Email.From",
+      "detail": "Optional/new request property 'Email.From' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services requestBody.Email.FromName",
+      "detail": "Optional/new request property 'Email.FromName' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services requestBody.Email.TemplateId",
+      "detail": "Optional/new request property 'Email.TemplateId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/Services response:201.email",
+      "detail": "Optional/new response property 'email' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/Services/{Sid} response:200.email",
+      "detail": "Optional/new response property 'email' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} requestBody.Email.From",
+      "detail": "Optional/new request property 'Email.From' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} requestBody.Email.FromName",
+      "detail": "Optional/new request property 'Email.FromName' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} requestBody.Email.TemplateId",
+      "detail": "Optional/new request property 'Email.TemplateId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} response:200.email",
+      "detail": "Optional/new response property 'email' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v2/Services/{ServiceSid}/AitProtection/{Channel}",
+      "detail": "New endpoint operation 'GET /v2/Services/{ServiceSid}/AitProtection/{Channel}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}",
+      "detail": "New endpoint operation 'PUT /v2/Services/{ServiceSid}/AitProtection/{Channel}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services requestBody.Email.From",
+      "detail": "Optional/new request property 'Email.From' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services requestBody.Email.FromName",
+      "detail": "Optional/new request property 'Email.FromName' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services requestBody.Email.TemplateId",
+      "detail": "Optional/new request property 'Email.TemplateId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/Services response:201.email",
+      "detail": "Optional/new response property 'email' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/Services/{Sid} response:200.email",
+      "detail": "Optional/new response property 'email' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} requestBody.Email.From",
+      "detail": "Optional/new request property 'Email.From' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} requestBody.Email.FromName",
+      "detail": "Optional/new request property 'Email.FromName' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} requestBody.Email.TemplateId",
+      "detail": "Optional/new request property 'Email.TemplateId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v2/Services/{Sid} response:200.email",
+      "detail": "Optional/new response property 'email' added."
+    }
+  ]
+}

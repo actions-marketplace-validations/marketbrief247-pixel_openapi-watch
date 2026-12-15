@@ -1,0 +1,304 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-15T21:00:02.315Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 24,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/refs",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/refs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/tree",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/tree' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/devtools/browser requestBody.guardrails.deniedDomainSets",
+      "detail": "Optional/new request property 'deniedDomainSets' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/devtools/browser requestBody.guardrails.deniedDomains",
+      "detail": "Optional/new request property 'deniedDomains' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/abort",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/abort' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/complete",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/complete' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/parts/{part_number}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/parts/{part_number}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/cloudforce-one/v2/threat-signals/indicators (query:value)",
+      "detail": "Optional parameter 'value' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/exclude (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/exclude (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/fallback_domains (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/fallback_domains (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/include (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/include (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/exclude (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/exclude (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/fallback_domains (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/fallback_domains (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/include (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/include (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/workers/durable_objects/namespaces/{id}/export (query:bookmark)",
+      "detail": "Optional parameter 'bookmark' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/workers/durable_objects/namespaces/{id}/export (query:timestamp)",
+      "detail": "Optional parameter 'timestamp' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/workflows/{workflow_name}/instances/{instance_id} response:200.result.trigger.event",
+      "detail": "Optional/new response property 'event' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/refs",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/refs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/tree",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/artifacts/namespaces/{namespace}/repos/{name}/tree' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/devtools/browser requestBody.guardrails.deniedDomainSets",
+      "detail": "Optional/new request property 'deniedDomainSets' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/devtools/browser requestBody.guardrails.deniedDomains",
+      "detail": "Optional/new request property 'deniedDomains' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/abort",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/abort' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/complete",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/complete' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/parts/{part_number}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/cloudforce-one/v2/requests/{project_type}/{request_id}/assets/multipart/parts/{part_number}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/cloudforce-one/v2/threat-signals/indicators (query:value)",
+      "detail": "Optional parameter 'value' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/exclude (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/exclude (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/fallback_domains (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/fallback_domains (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/include (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/include (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/exclude (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/exclude (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/fallback_domains (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/fallback_domains (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/include (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/devices/policy/{policy_id}/include (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/workers/durable_objects/namespaces/{id}/export (query:bookmark)",
+      "detail": "Optional parameter 'bookmark' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/workers/durable_objects/namespaces/{id}/export (query:timestamp)",
+      "detail": "Optional parameter 'timestamp' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/workflows/{workflow_name}/instances/{instance_id} response:200.result.trigger.event",
+      "detail": "Optional/new response property 'event' added."
+    }
+  ]
+}

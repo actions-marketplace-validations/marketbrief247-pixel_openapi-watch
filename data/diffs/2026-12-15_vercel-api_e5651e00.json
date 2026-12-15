@@ -1,0 +1,179 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-15T21:00:02.315Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 4,
+  "nonBreakingCount": 8,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/tree response:200.invocation.cancellation.requestedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/tree response:200.invocation.cancellation.raisedToStop.raisedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt} response:200.invocation.cancellation.requestedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt} response:200.invocation.cancellation.raisedToStop.raisedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v12/deployments/{id}/cancel response:200.oidcTokenClaims.project_tier",
+      "detail": "Optional/new response property 'project_tier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/attack-status response:200.anomalies",
+      "detail": "Optional/new response property 'anomalies' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /storage/stores/{id} (query:teamId)",
+      "detail": "Optional parameter 'teamId' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /storage/stores/{id} (query:slug)",
+      "detail": "Optional parameter 'slug' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /storage/stores/blob (query:teamId)",
+      "detail": "Optional parameter 'teamId' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /storage/stores/blob (query:slug)",
+      "detail": "Optional parameter 'slug' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "DELETE /storage/stores/blob/{id} (query:teamId)",
+      "detail": "Optional parameter 'teamId' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "DELETE /storage/stores/blob/{id} (query:slug)",
+      "detail": "Optional parameter 'slug' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v12/deployments/{id}/cancel response:200.oidcTokenClaims.project_tier",
+      "detail": "Optional/new response property 'project_tier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/security/firewall/attack-status response:200.anomalies",
+      "detail": "Optional/new response property 'anomalies' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /storage/stores/{id} (query:teamId)",
+      "detail": "Optional parameter 'teamId' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /storage/stores/{id} (query:slug)",
+      "detail": "Optional parameter 'slug' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /storage/stores/blob (query:teamId)",
+      "detail": "Optional parameter 'teamId' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /storage/stores/blob (query:slug)",
+      "detail": "Optional parameter 'slug' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "DELETE /storage/stores/blob/{id} (query:teamId)",
+      "detail": "Optional parameter 'teamId' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "DELETE /storage/stores/blob/{id} (query:slug)",
+      "detail": "Optional parameter 'slug' (query) added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/tree response:200.invocation.cancellation.requestedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/tree response:200.invocation.cancellation.raisedToStop.raisedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt} response:200.invocation.cancellation.requestedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt} response:200.invocation.cancellation.raisedToStop.raisedBy.userId",
+      "detail": "Property 'userId' was removed from response schema."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-15T21:00:36.467Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "Both CI invocation endpoints (tree and attempt) no longer expose the cancellation requester’s or stop initiator’s user ID. Consumers that require these fields may fail response validation or lose user attribution.",
+    "summaryJa": "CI 呼び出しのツリー取得・試行取得の両 API で、キャンセル要求者と停止を指示したユーザーの ID がレスポンスから削除されました。これらの項目を必須とするクライアントでは、レスポンス検証に失敗したり、操作したユーザーを特定できなくなったりする可能性があります。",
+    "impactedUseCases": [
+      "Cancellation audit logs",
+      "CI dashboards that display who requested cancellation or initiated a stop",
+      "Strict response validation for tree and attempt endpoints"
+    ],
+    "migrationSteps": [
+      "Update response types and validators for both endpoints so neither userId is required.",
+      "Display or record attribution as unavailable when these IDs are absent; use a separate verified audit source if attribution is required.",
+      "Test both endpoints with cancellation responses that omit both IDs."
+    ],
+    "codeExample": "// Before: these fields were used for attribution.\nconst requesterId = cancellation?.requestedBy?.userId;\nconst stopInitiatorId = cancellation?.raisedToStop?.raisedBy?.userId;\n// After: neither ID is available from the updated response.\nconst attribution = { requester: 'Unavailable', stopInitiator: 'Unavailable' };"
+  }
+}

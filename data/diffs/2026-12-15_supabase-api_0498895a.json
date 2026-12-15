@@ -1,0 +1,40 @@
+{
+  "targetId": "supabase-api",
+  "targetName": "Supabase Management API",
+  "category": "Database",
+  "docsUrl": "https://supabase.com/docs/reference/api/introduction",
+  "detectedAt": "2026-12-15T21:00:02.315Z",
+  "prevVersion": "1.0.0",
+  "nextVersion": "1.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/oauth/authorize (query:idp_hint)",
+      "detail": "Optional parameter 'idp_hint' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/projects/{ref}/analytics/metrics",
+      "detail": "New endpoint operation 'GET /v1/projects/{ref}/analytics/metrics' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/oauth/authorize (query:idp_hint)",
+      "detail": "Optional parameter 'idp_hint' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/projects/{ref}/analytics/metrics",
+      "detail": "New endpoint operation 'GET /v1/projects/{ref}/analytics/metrics' added."
+    }
+  ]
+}
