@@ -232,7 +232,7 @@ export function buildSite(options = {}) {
     <section class="cta">
       <div>
         <strong>OpenAPI Watch Pro ($19/mo or $99/yr): Custom Specs &amp; Slack/Discord Alerts</strong>
-        <div class="sub">Monitor private or vendor-specific OpenAPI URLs with instant breaking-change webhooks and AI migration briefs.</div>
+        <div class="sub">Included immediately: up to 10 private/vendor OpenAPI URLs, instant Slack/Discord breaking-change webhooks, full AI migration code patches, and 24h setup onboarding.</div>
       </div>
       <div class="cta-actions">
         <a class="cta-btn" href="https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8" rel="noopener noreferrer">Subscribe to Pro ($19/mo or $99/yr)</a>
