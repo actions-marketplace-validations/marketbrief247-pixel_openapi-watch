@@ -1,0 +1,2375 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-16T21:00:02.344Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 21,
+  "nonBreakingCount": 174,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/enabled-domains",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/pay-per-use/enabled-domains' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/proposals",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/pay-per-use/proposals' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /accounts/{account_id}/pay-per-use/proposals",
+      "detail": "Endpoint operation 'POST /accounts/{account_id}/pay-per-use/proposals' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/usage-stats",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/pay-per-use/usage-stats' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/zones_can_be_enabled",
+      "detail": "Endpoint operation 'PATCH /accounts/{account_id}/pay-per-use/zones_can_be_enabled' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/can_be_enabled",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/can_be_enabled' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/configuration",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/configuration' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PATCH /zones/{zone_id}/pay-per-use/configuration",
+      "detail": "Endpoint operation 'PATCH /zones/{zone_id}/pay-per-use/configuration' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/operators",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/operators' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "DELETE /zones/{zone_id}/pay-per-use/operators/{operator_id}/price",
+      "detail": "Endpoint operation 'DELETE /zones/{zone_id}/pay-per-use/operators/{operator_id}/price' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /zones/{zone_id}/pay-per-use/operators/{operator_id}/price",
+      "detail": "Endpoint operation 'POST /zones/{zone_id}/pay-per-use/operators/{operator_id}/price' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/usage-stats",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/usage-stats' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/pay-per-use/usage-stats",
+      "detail": "Endpoint operation 'GET /{account_or_zone}/{account_or_zone_id}/pay-per-use/usage-stats' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/buyer/configuration response:200.result.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.enabled",
+      "detail": "Property 'enabled' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_MADE_REQUIRED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.name",
+      "detail": "Existing request property 'name' became required."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration response:200.result.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.enabled",
+      "detail": "Property 'enabled' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/pay-per-use/buyer/configuration response:200.result.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from response schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers requestBody.automatic_xaa_enabled",
+      "detail": "Optional/new request property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers requestBody.xaa_mode",
+      "detail": "Optional/new request property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} requestBody.automatic_xaa_enabled",
+      "detail": "Optional/new request property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} requestBody.xaa_mode",
+      "detail": "Optional/new request property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role",
+      "detail": "Optional/new request property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} requestBody.secret_name_format",
+      "detail": "Optional/new request property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/alerting/v3/destinations/webhooks requestBody.headers",
+      "detail": "Optional/new request property 'headers' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/alerting/v3/destinations/webhooks/{webhook_id} requestBody.headers",
+      "detail": "Optional/new request property 'headers' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/basin-catalog/{bucket_name}/enable requestBody.jurisdiction",
+      "detail": "Optional/new request property 'jurisdiction' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/batch",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-rendering/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-rendering/batch/{job_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-rendering/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-rendering/batch/{job_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-rendering/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-rendering/batch/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-rendering/batch/{job_id}/records/{record_id}/{format}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/accessibilityTree",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/accessibilityTree' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/batch",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-run/batch/{job_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-run/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/batch/{job_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/batch/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/batch/{job_id}/records/{record_id}/{format}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/content",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/content' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/crawl",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/crawl' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-run/crawl/{job_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-run/crawl/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/crawl/{job_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/crawl/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/crawl/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/crawl/{job_id}/records/{record_id}/{format}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/devtools/browser",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/devtools/browser' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-run/devtools/browser/{session_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-run/devtools/browser/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/activate/{target_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/activate/{target_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/close/{target_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/close/{target_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list/{target_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list/{target_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/new",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/new' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/protocol",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/protocol' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/version",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/version' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/devtools/browser/{session_id}/live_view",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/devtools/browser/{session_id}/live_view' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/session",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/session' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/session/{session_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/session/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/json",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/links",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/links' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/markdown",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/markdown' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/pdf",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/pdf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/recording/{session_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/recording/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/recording/{session_id}/network",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/recording/{session_id}/network' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/scrape",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/scrape' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/screenshot",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/screenshot' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/script' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script/{session_id}",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/script/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/snapshot",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/snapshot' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/calls/apps/{app_id}/secrets/rotate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/calls/apps/{app_id}/secrets/rotate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/clip",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/clip' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/copy",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/copy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/direct_upload",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/direct_upload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/keys",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/keys",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/keys/{identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/keys/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/live_inputs",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/live_inputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/disable",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/disable' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/enable",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/enable' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/rotate_keys",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/rotate_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/storage-usage",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/storage-usage' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/watermarks",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/watermarks",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/watermarks/{identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/watermarks/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/watermarks/{identifier}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/watermarks/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/webhook",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/webhook' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/webhook",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/webhook' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/webhook",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/webhook' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/audio",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/audio' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/audio/copy",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/audio/copy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}",
+      "detail": "New endpoint operation 'PATCH /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/captions",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/captions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}/captions/{language}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}/captions/{language}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/captions/{language}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/captions/{language}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/{identifier}/captions/{language}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/{identifier}/captions/{language}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/captions/{language}/generate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/captions/{language}/generate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/captions/{language}/vtt",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/captions/{language}/vtt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}/downloads/{download_type}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}/downloads/{download_type}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/downloads/{download_type}",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/downloads/{download_type}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/token",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/token' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/config",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/observability/config/datasets/{dataset}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/observability/config/datasets/{dataset}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/config/datasets/{dataset}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/config/datasets/{dataset}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/observability/config/datasets/{dataset}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/observability/config/datasets/{dataset}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/config/effective",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/config/effective' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/datasets",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/datasets' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/global-grants",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/global-grants' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/users",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/users' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/oauth-apps",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/oauth-apps' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/r2-catalog/{bucket_name}/enable requestBody.jurisdiction",
+      "detail": "Optional/new request property 'jurisdiction' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/realtime/sfu_apps/{app_id}/secrets/rotate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/realtime/sfu_apps/{app_id}/secrets/rotate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/workers/observability/usage (query:includeZoneNames)",
+      "detail": "Optional parameter 'includeZoneNames' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancing_analytics/events (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancing_analytics/events (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /zones/{zone_id}/session_identifier",
+      "detail": "New endpoint operation 'DELETE /zones/{zone_id}/session_identifier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /zones/{zone_id}/session_identifier",
+      "detail": "New endpoint operation 'GET /zones/{zone_id}/session_identifier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /zones/{zone_id}/session_identifier",
+      "detail": "New endpoint operation 'PUT /zones/{zone_id}/session_identifier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/enabled-domains",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/pay-per-use/enabled-domains' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/proposals",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/pay-per-use/proposals' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /accounts/{account_id}/pay-per-use/proposals",
+      "detail": "Endpoint operation 'POST /accounts/{account_id}/pay-per-use/proposals' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/usage-stats",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/pay-per-use/usage-stats' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/zones_can_be_enabled",
+      "detail": "Endpoint operation 'PATCH /accounts/{account_id}/pay-per-use/zones_can_be_enabled' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/can_be_enabled",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/can_be_enabled' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/configuration",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/configuration' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PATCH /zones/{zone_id}/pay-per-use/configuration",
+      "detail": "Endpoint operation 'PATCH /zones/{zone_id}/pay-per-use/configuration' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/operators",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/operators' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "DELETE /zones/{zone_id}/pay-per-use/operators/{operator_id}/price",
+      "detail": "Endpoint operation 'DELETE /zones/{zone_id}/pay-per-use/operators/{operator_id}/price' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /zones/{zone_id}/pay-per-use/operators/{operator_id}/price",
+      "detail": "Endpoint operation 'POST /zones/{zone_id}/pay-per-use/operators/{operator_id}/price' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /zones/{zone_id}/pay-per-use/usage-stats",
+      "detail": "Endpoint operation 'GET /zones/{zone_id}/pay-per-use/usage-stats' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/pay-per-use/usage-stats",
+      "detail": "Endpoint operation 'GET /{account_or_zone}/{account_or_zone_id}/pay-per-use/usage-stats' was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers requestBody.automatic_xaa_enabled",
+      "detail": "Optional/new request property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers requestBody.xaa_mode",
+      "detail": "Optional/new request property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/access/ai-controls/mcp/servers response:201.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} requestBody.automatic_xaa_enabled",
+      "detail": "Optional/new request property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} requestBody.xaa_mode",
+      "detail": "Optional/new request property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.automatic_xaa_enabled",
+      "detail": "Optional/new response property 'automatic_xaa_enabled' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_last_checked_at",
+      "detail": "Optional/new response property 'xaa_last_checked_at' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_mode",
+      "detail": "Optional/new response property 'xaa_mode' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/ai-controls/mcp/servers/{id} response:200.result.xaa_support",
+      "detail": "Optional/new response property 'xaa_support' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role",
+      "detail": "Optional/new request property 'aws_role' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.identity_tracking",
+      "detail": "Optional/new response property 'identity_tracking' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} response:200.result.aws_role.source_identity",
+      "detail": "Optional/new response property 'source_identity' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} requestBody.secret_name_format",
+      "detail": "Optional/new request property 'secret_name_format' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/alerting/v3/destinations/webhooks requestBody.headers",
+      "detail": "Optional/new request property 'headers' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/alerting/v3/destinations/webhooks/{webhook_id} requestBody.headers",
+      "detail": "Optional/new request property 'headers' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/basin-catalog/{bucket_name}/enable requestBody.jurisdiction",
+      "detail": "Optional/new request property 'jurisdiction' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/batch",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-rendering/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-rendering/batch/{job_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-rendering/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-rendering/batch/{job_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-rendering/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-rendering/batch/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-rendering/batch/{job_id}/records/{record_id}/{format}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/accessibilityTree",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/accessibilityTree' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/batch",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-run/batch/{job_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-run/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/batch/{job_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/batch/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/batch/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/batch/{job_id}/records/{record_id}/{format}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/content",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/content' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/crawl",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/crawl' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-run/crawl/{job_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-run/crawl/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/crawl/{job_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/crawl/{job_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/crawl/{job_id}/records/{record_id}/{format}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/crawl/{job_id}/records/{record_id}/{format}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/devtools/browser",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/devtools/browser' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser-run/devtools/browser/{session_id}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser-run/devtools/browser/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/activate/{target_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/activate/{target_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/close/{target_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/close/{target_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list/{target_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/list/{target_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/new",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/new' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/protocol",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/protocol' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/version",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/browser/{session_id}/json/version' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/devtools/browser/{session_id}/live_view",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/devtools/browser/{session_id}/live_view' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/session",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/session' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/devtools/session/{session_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/devtools/session/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/json",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/json' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/links",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/links' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/markdown",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/markdown' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/pdf",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/pdf' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/recording/{session_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/recording/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser-run/recording/{session_id}/network",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser-run/recording/{session_id}/network' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/scrape",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/scrape' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/screenshot",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/screenshot' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/script' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script/{session_id}",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/script/{session_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/snapshot",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser-run/snapshot' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/calls/apps/{app_id}/secrets/rotate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/calls/apps/{app_id}/secrets/rotate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitor_groups (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/monitors (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/clip",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/clip' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/copy",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/copy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/direct_upload",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/direct_upload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/keys",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/keys",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/keys/{identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/keys/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/live_inputs",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/live_inputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/disable",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/disable' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/enable",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/enable' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/live_inputs/{live_input_identifier}/outputs/{output_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/rotate_keys",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/live_inputs/{live_input_identifier}/rotate_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/storage-usage",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/storage-usage' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/watermarks",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/watermarks",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/watermarks/{identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/watermarks/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/watermarks/{identifier}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/watermarks/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/webhook",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/webhook' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/webhook",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/webhook' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/webhook",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/webhook' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/audio",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/audio' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/audio/copy",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/audio/copy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}",
+      "detail": "New endpoint operation 'PATCH /accounts/{account_id}/media/{identifier}/audio/{audio_identifier}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/captions",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/captions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}/captions/{language}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}/captions/{language}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/captions/{language}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/captions/{language}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/media/{identifier}/captions/{language}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/media/{identifier}/captions/{language}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/captions/{language}/generate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/captions/{language}/generate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/media/{identifier}/captions/{language}/vtt",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/media/{identifier}/captions/{language}/vtt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/media/{identifier}/downloads/{download_type}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/media/{identifier}/downloads/{download_type}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/downloads/{download_type}",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/downloads/{download_type}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/media/{identifier}/token",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/media/{identifier}/token' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/config",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/config' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/observability/config/datasets/{dataset}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/observability/config/datasets/{dataset}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/config/datasets/{dataset}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/config/datasets/{dataset}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/observability/config/datasets/{dataset}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/observability/config/datasets/{dataset}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/config/effective",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/config/effective' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/datasets",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/datasets' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/global-grants",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/global-grants' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/users",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/integrations/{id}/oauth-apps/{app_id}/users' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/one/oauth-apps",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/one/oauth-apps' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/pay-per-use/buyer/configuration response:200.result.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.enabled",
+      "detail": "Property 'enabled' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_MADE_REQUIRED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.name",
+      "detail": "Existing request property 'name' became required."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PATCH /accounts/{account_id}/pay-per-use/buyer/configuration response:200.result.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/pay-per-use/buyer/configuration requestBody.enabled",
+      "detail": "Property 'enabled' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/pay-per-use/buyer/configuration response:200.result.default_price_usd_microcents",
+      "detail": "Property 'default_price_usd_microcents' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/r2-catalog/{bucket_name}/enable requestBody.jurisdiction",
+      "detail": "Optional/new request property 'jurisdiction' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/realtime/sfu_apps/{app_id}/secrets/rotate",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/realtime/sfu_apps/{app_id}/secrets/rotate' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/workers/observability/usage (query:includeZoneNames)",
+      "detail": "Optional parameter 'includeZoneNames' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/monitors (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /user/load_balancers/pools (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancing_analytics/events (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /user/load_balancing_analytics/events (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /zones/{zone_id}/load_balancers (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /zones/{zone_id}/session_identifier",
+      "detail": "New endpoint operation 'DELETE /zones/{zone_id}/session_identifier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /zones/{zone_id}/session_identifier",
+      "detail": "New endpoint operation 'GET /zones/{zone_id}/session_identifier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /zones/{zone_id}/session_identifier",
+      "detail": "New endpoint operation 'PUT /zones/{zone_id}/session_identifier' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:page)",
+      "detail": "Optional parameter 'page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:per_page)",
+      "detail": "Optional parameter 'per_page' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:limit)",
+      "detail": "Optional parameter 'limit' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /{account_or_zone}/{account_or_zone_id}/load_balancers (query:offset)",
+      "detail": "Optional parameter 'offset' (query) added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-16T21:00:27.199Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "Despite the unchanged 4.0.0 version, the OpenAPI spec removes 13 account- and zone-level pay-per-use operations. Buyer configuration PATCH now requires name, PATCH and PUT no longer accept enabled or default_price_usd_microcents in the schema, and GET and PATCH no longer declare the default price in responses.",
+    "summaryJa": "バージョンは4.0.0のままですが、OpenAPI仕様からアカウントおよびゾーン単位の従量課金API操作が13件削除されました。購入者設定ではPATCHのnameが必須になり、PATCHとPUTのリクエストからenabledとdefault_price_usd_microcentsが、GETとPATCHのレスポンスからdefault_price_usd_microcentsが削除されました。",
+    "impactedUseCases": [
+      "Pay-per-use eligibility, configuration, and operator pricing",
+      "Proposal management and usage reporting",
+      "Buyer configuration updates and default-price reads"
+    ],
+    "migrationSteps": [
+      "Inventory calls to removed operations, verify supported replacements with Cloudflare, and disable affected workflows where no replacement is confirmed.",
+      "Supply a valid name on buyer configuration PATCH requests and omit enabled and default_price_usd_microcents from PATCH and PUT payloads.",
+      "Remove dependencies on default_price_usd_microcents in GET and PATCH responses, regenerate API clients, and rerun contract tests."
+    ],
+    "codeExample": "const path = `/accounts/${accountId}/pay-per-use/buyer/configuration`;\n// Before\nawait api.patch(path, { enabled: true, default_price_usd_microcents: price });\n// After: updates the name only; does not enable billing or set a price.\nawait api.patch(path, { name: buyerName });"
+  }
+}

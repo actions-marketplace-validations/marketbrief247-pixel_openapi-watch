@@ -1,0 +1,28 @@
+{
+  "targetId": "supabase-api",
+  "targetName": "Supabase Management API",
+  "category": "Database",
+  "docsUrl": "https://supabase.com/docs/reference/api/introduction",
+  "detectedAt": "2026-12-16T21:00:02.344Z",
+  "prevVersion": "1.0.0",
+  "nextVersion": "1.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 1,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/projects/{ref}/oauth/token",
+      "detail": "New endpoint operation 'POST /v1/projects/{ref}/oauth/token' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/projects/{ref}/oauth/token",
+      "detail": "New endpoint operation 'POST /v1/projects/{ref}/oauth/token' added."
+    }
+  ]
+}
