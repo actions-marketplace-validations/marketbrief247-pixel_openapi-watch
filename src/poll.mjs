@@ -49,8 +49,11 @@ async function fetchWithRetry(fetchFn, url, headers, timeoutMs, maxAttempts = 3,
     try {
       const res = await fetchFn(url, { headers, signal: controller.signal });
       const retryableStatus = res.status === 429 || res.status >= 500;
-      if (!retryableStatus || attempt >= maxAttempts) {
-        return res;
+      if (retryableStatus && attempt < maxAttempts) {
+        await res.arrayBuffer().catch(() => {});
+      } else {
+        const bodyText = res.status === 304 || !res.ok ? "" : await res.text();
+        return { status: res.status, ok: res.ok, headers: res.headers, bodyText };
       }
     } catch (err) {
       lastErr = err;
@@ -115,7 +118,7 @@ export async function pollTargets(options = {}) {
         continue;
       }
 
-      const bodyText = await res.text();
+      const bodyText = res.bodyText;
       const contentHash = sha256(bodyText);
       const latestSnapshotPath = path.join(snapshotsDir, `${target.id}.latest.txt`);
       const prevBody = fs.existsSync(latestSnapshotPath) ? fs.readFileSync(latestSnapshotPath, "utf8") : null;

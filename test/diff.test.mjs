@@ -355,6 +355,7 @@ describe("OpenAPI Diff & Static Site Generator", () => {
           poll_policy: { timeout_ms: 5000 },
           targets: [
             { id: "flaky-net", name: "Flaky Net API", spec_url: "https://example.com/net.json", docs_url: "https://example.com" },
+            { id: "flaky-body", name: "Flaky Body API", spec_url: "https://example.com/body.json", docs_url: "https://example.com" },
             { id: "flaky-503", name: "Flaky 503 API", spec_url: "https://example.com/503.json", docs_url: "https://example.com" },
             { id: "missing-404", name: "Missing 404 API", spec_url: "https://example.com/404.json", docs_url: "https://example.com" }
           ]
@@ -362,7 +363,7 @@ describe("OpenAPI Diff & Static Site Generator", () => {
         "utf8"
       );
 
-      const counts = { "flaky-net": 0, "flaky-503": 0, "missing-404": 0 };
+      const counts = { "flaky-net": 0, "flaky-body": 0, "flaky-503": 0, "missing-404": 0 };
       const specBody = JSON.stringify({ openapi: "3.0.3", info: { version: "1.0.0" }, paths: {} });
       const mockFetch = async (url) => {
         if (url.endsWith("net.json")) {
@@ -371,6 +372,20 @@ describe("OpenAPI Diff & Static Site Generator", () => {
             throw new Error("fetch failed");
           }
           return new Response(specBody, { status: 200, headers: { etag: "\"v1\"" } });
+        }
+        if (url.endsWith("body.json")) {
+          counts["flaky-body"] += 1;
+          if (counts["flaky-body"] === 1) {
+            return {
+              status: 200,
+              ok: true,
+              headers: new Headers(),
+              text: async () => {
+                throw new Error("fetch failed");
+              }
+            };
+          }
+          return new Response(specBody, { status: 200 });
         }
         if (url.endsWith("503.json")) {
           counts["flaky-503"] += 1;
@@ -385,12 +400,14 @@ describe("OpenAPI Diff & Static Site Generator", () => {
 
       const out = await pollTargets({ rootDir: tmp, fetchFn: mockFetch, maxAttempts: 3, retryDelayMs: 0 });
       assert.equal(counts["flaky-net"], 3);
+      assert.equal(counts["flaky-body"], 2);
       assert.equal(counts["flaky-503"], 2);
       assert.equal(counts["missing-404"], 1);
       assert.deepEqual(
         out.results.map((r) => ({ id: r.id, status: r.status })),
         [
           { id: "flaky-net", status: "baseline_saved" },
+          { id: "flaky-body", status: "baseline_saved" },
           { id: "flaky-503", status: "baseline_saved" },
           { id: "missing-404", status: "http_error" }
         ]
