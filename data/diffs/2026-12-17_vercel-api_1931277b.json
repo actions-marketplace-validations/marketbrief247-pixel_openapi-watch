@@ -1,0 +1,443 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-17T21:00:02.860Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 4,
+  "nonBreakingCount": 30,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /api-keys",
+      "detail": "Endpoint operation 'POST /api-keys' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PATCH /api-keys/{apiKeyID}/quota",
+      "detail": "Endpoint operation 'PATCH /api-keys/{apiKeyID}/quota' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "GET /v1/log-drains (query:includeMetadata)",
+      "detail": "Parameter 'includeMetadata' (query) was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "GET /v1/log-drains (query:includeDeliveryStats)",
+      "detail": "Parameter 'includeDeliveryStats' (query) was removed."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/log-drains/{id} (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/log-drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/log-drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/drains/{id} (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /v1/drains/{id} (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /v1/global-config/{edgeConfigId}/items (header:If-Match)",
+      "detail": "Optional parameter 'If-Match' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/global-config/{edgeConfigId}/items response:200.digest",
+      "detail": "Optional/new response property 'digest' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v2/integrations/log-drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/api-keys",
+      "detail": "New endpoint operation 'POST /v1/api-keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/api-keys/{apiKeyID}/quota",
+      "detail": "New endpoint operation 'PATCH /v1/api-keys/{apiKeyID}/quota' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends requestBody.inheritStandardProtectionAsAll",
+      "detail": "Optional/new request property 'inheritStandardProtectionAsAll' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/teams/{teamId} response:200.deploymentStorageRollout.discountAppliedAt",
+      "detail": "Optional/new response property 'discountAppliedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/teams/{teamId} response:200.deploymentStorageRollout.discountDays",
+      "detail": "Optional/new response property 'discountDays' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v2/teams/{teamId} response:200.deploymentStorageRollout.discountAppliedAt",
+      "detail": "Optional/new response property 'discountAppliedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v2/teams/{teamId} response:200.deploymentStorageRollout.discountDays",
+      "detail": "Optional/new response property 'discountDays' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v4/aliases/{idOrAlias} response:200.microfrontends.inheritStandardProtectionAsAll",
+      "detail": "Optional/new response property 'inheritStandardProtectionAsAll' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "POST /api-keys",
+      "detail": "Endpoint operation 'POST /api-keys' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "PATCH /api-keys/{apiKeyID}/quota",
+      "detail": "Endpoint operation 'PATCH /api-keys/{apiKeyID}/quota' was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/log-drains/{id} (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "GET /v1/log-drains (query:includeMetadata)",
+      "detail": "Parameter 'includeMetadata' (query) was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "GET /v1/log-drains (query:includeDeliveryStats)",
+      "detail": "Parameter 'includeDeliveryStats' (query) was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/log-drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/log-drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /v1/drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v1/drains/{id} (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /v1/drains/{id} (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /v1/global-config/{edgeConfigId}/items (header:If-Match)",
+      "detail": "Optional parameter 'If-Match' (header) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/global-config/{edgeConfigId}/items response:200.digest",
+      "detail": "Optional/new response property 'digest' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /v2/integrations/log-drains (query:includeSecrets)",
+      "detail": "Optional parameter 'includeSecrets' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/api-keys",
+      "detail": "New endpoint operation 'POST /v1/api-keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /v1/api-keys/{apiKeyID}/quota",
+      "detail": "New endpoint operation 'PATCH /v1/api-keys/{apiKeyID}/quota' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends requestBody.inheritStandardProtectionAsAll",
+      "detail": "Optional/new request property 'inheritStandardProtectionAsAll' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.schedulePayload",
+      "detail": "Optional/new response property 'schedulePayload' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.schedulePayloadPreview",
+      "detail": "Optional/new response property 'schedulePayloadPreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/teams/{teamId} response:200.deploymentStorageRollout.discountAppliedAt",
+      "detail": "Optional/new response property 'discountAppliedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v2/teams/{teamId} response:200.deploymentStorageRollout.discountDays",
+      "detail": "Optional/new response property 'discountDays' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v2/teams/{teamId} response:200.deploymentStorageRollout.discountAppliedAt",
+      "detail": "Optional/new response property 'discountAppliedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v2/teams/{teamId} response:200.deploymentStorageRollout.discountDays",
+      "detail": "Optional/new response property 'discountDays' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v4/aliases/{idOrAlias} response:200.microfrontends.inheritStandardProtectionAsAll",
+      "detail": "Optional/new response property 'inheritStandardProtectionAsAll' added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-17T21:01:16.031Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "The new spec removes API key creation and quota update endpoints without listing replacements. GET /v1/log-drains no longer supports the includeMetadata or includeDeliveryStats query parameters.",
+    "summaryJa": "新しい仕様では、APIキーの作成とクォータ更新のエンドポイントが削除され、代替は記載されていません。GET /v1/log-drains では、includeMetadata と includeDeliveryStats のクエリパラメータがサポートされなくなりました。",
+    "impactedUseCases": [
+      "Automated API key provisioning",
+      "API key quota management",
+      "Log drain inventory and delivery monitoring"
+    ],
+    "migrationSteps": [
+      "Confirm a supported replacement with Vercel before migrating API key creation and quota update workflows.",
+      "Remove includeMetadata and includeDeliveryStats from GET /v1/log-drains calls and regenerate affected clients.",
+      "Test whether the list response still meets metadata and monitoring needs; includeSecrets does not replace either removed parameter."
+    ],
+    "codeExample": "# Before\ncurl -H \"Authorization: Bearer $VERCEL_TOKEN\" 'https://api.vercel.com/v1/log-drains?includeMetadata=true&includeDeliveryStats=true'\n# After\ncurl -H \"Authorization: Bearer $VERCEL_TOKEN\" 'https://api.vercel.com/v1/log-drains'"
+  }
+}

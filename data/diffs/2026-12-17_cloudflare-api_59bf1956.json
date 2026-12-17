@@ -1,0 +1,622 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-17T21:00:02.860Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 2,
+  "nonBreakingCount": 47,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways requestBody.secret_name_format",
+      "detail": "Property 'secret_name_format' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} requestBody.secret_name_format",
+      "detail": "Property 'secret_name_format' was removed from request schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/keys requestBody.enable_post_quantum_keys",
+      "detail": "Optional/new request property 'enable_post_quantum_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/access/keys/rotate (query:algorithm)",
+      "detail": "Optional parameter 'algorithm' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/access/logs/idp_diagnostics",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/access/logs/idp_diagnostics' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/@cf/{author}/{name}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/@cf/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/@cf/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/@cf/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/{author}/{name}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser/watermarks",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser/watermarks",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/browser/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/browser/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/containers/registries/{domain}/credentials requestBody.service",
+      "detail": "Optional/new request property 'service' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/data-security/posture/actions/jobs",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/data-security/posture/actions/jobs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/data-security/posture/asset_schemas/{asset_class}/action_types",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/data-security/posture/asset_schemas/{asset_class}/action_types' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/infrastructure/targets (query:target_type)",
+      "detail": "Optional parameter 'target_type' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/infrastructure/targets (query:hostname_suffix)",
+      "detail": "Optional parameter 'hostname_suffix' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/infrastructure/targets requestBody.target_type",
+      "detail": "Optional/new request property 'target_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/infrastructure/targets/{target_id} requestBody.target_type",
+      "detail": "Optional/new request property 'target_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'PATCH /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-cancel",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-cancel' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-status",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-status' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /accounts/{account_id}/registrar/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'PATCH /accounts/{account_id}/registrar/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-cancel",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-cancel' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-status",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-status' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/tags/suggestions",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/tags/suggestions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models",
+      "detail": "New endpoint operation 'GET /ai/catalog/models' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/@cf/{author}/{name}",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/@cf/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/@cf/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/@cf/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/{author}/{name}",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/default-deny",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/default-deny' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/default-deny",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/default-deny' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/default-deny/accounts",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/default-deny/accounts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/default-deny/exclusions",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/default-deny/exclusions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'DELETE /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/enforce-twofactor",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/enforce-twofactor' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/enforce-twofactor",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/enforce-twofactor' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/enforce-twofactor/accounts",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/enforce-twofactor/accounts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/enforce-twofactor/exclusions",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/enforce-twofactor/exclusions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'DELETE /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/access/keys requestBody.enable_post_quantum_keys",
+      "detail": "Optional/new request property 'enable_post_quantum_keys' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/access/keys/rotate (query:algorithm)",
+      "detail": "Optional parameter 'algorithm' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/access/logs/idp_diagnostics",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/access/logs/idp_diagnostics' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/ai-gateway/gateways requestBody.secret_name_format",
+      "detail": "Property 'secret_name_format' was removed from request schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_REMOVED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{id} requestBody.secret_name_format",
+      "detail": "Property 'secret_name_format' was removed from request schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/@cf/{author}/{name}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/@cf/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/@cf/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/@cf/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/{author}/{name}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/ai/models/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/ai/models/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser/watermarks",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/browser/watermarks",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/browser/watermarks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /accounts/{account_id}/browser/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'DELETE /accounts/{account_id}/browser/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/browser/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/browser/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /accounts/{account_id}/browser/watermarks/{watermarkId}",
+      "detail": "New endpoint operation 'PUT /accounts/{account_id}/browser/watermarks/{watermarkId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/containers/registries/{domain}/credentials requestBody.service",
+      "detail": "Optional/new request property 'service' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/data-security/posture/actions/jobs",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/data-security/posture/actions/jobs' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/data-security/posture/asset_schemas/{asset_class}/action_types",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/data-security/posture/asset_schemas/{asset_class}/action_types' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/infrastructure/targets (query:target_type)",
+      "detail": "Optional parameter 'target_type' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/infrastructure/targets (query:hostname_suffix)",
+      "detail": "Optional parameter 'hostname_suffix' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/infrastructure/targets requestBody.target_type",
+      "detail": "Optional/new request property 'target_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/infrastructure/targets/{target_id} requestBody.target_type",
+      "detail": "Optional/new request property 'target_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'PATCH /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-cancel",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-cancel' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-status",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar-sandbox/registrations/{domain_name}/contacts/update-status' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PATCH /accounts/{account_id}/registrar/registrations/{domain_name}/contacts",
+      "detail": "New endpoint operation 'PATCH /accounts/{account_id}/registrar/registrations/{domain_name}/contacts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-cancel",
+      "detail": "New endpoint operation 'POST /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-cancel' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-status",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/registrar/registrations/{domain_name}/contacts/update-status' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/tags/suggestions",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/tags/suggestions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models",
+      "detail": "New endpoint operation 'GET /ai/catalog/models' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/@cf/{author}/{name}",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/@cf/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/@cf/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/@cf/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/{author}/{name}",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/{author}/{name}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /ai/catalog/models/{author}/{name}/schema",
+      "detail": "New endpoint operation 'GET /ai/catalog/models/{author}/{name}/schema' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/default-deny",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/default-deny' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/default-deny",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/default-deny' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/default-deny/accounts",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/default-deny/accounts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/default-deny/exclusions",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/default-deny/exclusions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'DELETE /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/default-deny/exclusions/{excluded_account_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/enforce-twofactor",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/enforce-twofactor' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/enforce-twofactor",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/enforce-twofactor' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/enforce-twofactor/accounts",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/enforce-twofactor/accounts' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /organizations/{organization_id}/policies/enforce-twofactor/exclusions",
+      "detail": "New endpoint operation 'GET /organizations/{organization_id}/policies/enforce-twofactor/exclusions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'DELETE /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/policies/enforce-twofactor/exclusions/{excluded_account_id}' added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-17T21:01:22.821Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "The Cloudflare API removed `secret_name_format` from AI Gateway create (POST) and update (PUT) request schemas without changing the API version. Clients that send the field may fail schema validation, and workflows that rely on custom secret naming should verify the resulting behavior.",
+    "summaryJa": "Cloudflare APIのバージョンは変わっていませんが、AI Gatewayの作成（POST）と更新（PUT）のリクエストスキーマから `secret_name_format` が削除されました。この項目を送信するクライアントではスキーマ検証に失敗する可能性があるため、独自のシークレット命名に依存する処理では変更後の動作を確認してください。",
+    "impactedUseCases": [
+      "Creating AI Gateways with custom secret naming",
+      "Updating AI Gateways with templates that send the removed field"
+    ],
+    "migrationSteps": [
+      "Remove `secret_name_format` from AI Gateway create and update payloads, including shared templates.",
+      "Regenerate schema-based clients and update request validation tests.",
+      "Test both operations in staging and check for a supported alternative if custom secret naming is required."
+    ],
+    "codeExample": "// Before: POST create or PUT update\nconst body = JSON.stringify({ ...gatewayFields, secret_name_format: customFormat });\n\n// After: omit the field from both request bodies\nconst body = JSON.stringify(gatewayFields);"
+  }
+}
