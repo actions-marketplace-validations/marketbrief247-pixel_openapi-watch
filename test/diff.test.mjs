@@ -164,6 +164,105 @@ describe("OpenAPI Diff & Static Site Generator", () => {
     assert.equal(changed.breaking[0].detail, "Type changed from 'null,string' to 'string'.");
   });
 
+  it("flattens allOf compositions without false-positive property removals and still detects real nested changes", () => {
+    const flatSpec = {
+      openapi: "3.0.3",
+      info: { version: "4.0.0" },
+      paths: {
+        "/accounts/{id}/profile": {
+          get: {
+            responses: {
+              "200": {
+                content: {
+                  "application/json": {
+                    schema: {
+                      type: "object",
+                      required: ["success", "errors", "messages", "result"],
+                      properties: {
+                        success: { type: "boolean" },
+                        errors: { type: "array" },
+                        messages: { type: "array" },
+                        result: {
+                          type: "object",
+                          properties: {
+                            name: { type: "string" }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    };
+
+    const allOfSameSpec = {
+      openapi: "3.0.3",
+      info: { version: "4.0.0" },
+      components: {
+        schemas: {
+          SuccessEnvelope: {
+            type: "object",
+            required: ["success", "errors", "messages"],
+            properties: {
+              success: { type: "boolean" },
+              errors: { type: "array" },
+              messages: { type: "array" }
+            }
+          },
+          Profile: {
+            type: "object",
+            properties: {
+              name: { type: "string" }
+            }
+          }
+        }
+      },
+      paths: {
+        "/accounts/{id}/profile": {
+          get: {
+            responses: {
+              "200": {
+                content: {
+                  "application/json": {
+                    schema: {
+                      allOf: [
+                        { $ref: "#/components/schemas/SuccessEnvelope" },
+                        {
+                          type: "object",
+                          required: ["result"],
+                          properties: {
+                            result: {
+                              allOf: [{ $ref: "#/components/schemas/Profile" }]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    };
+
+    const noFalsePositives = diffOpenApiSpecs(flatSpec, allOfSameSpec);
+    assert.equal(noFalsePositives.breakingCount, 0);
+    assert.equal(noFalsePositives.nonBreakingCount, 0);
+
+    const allOfBrokenSpec = structuredClone(allOfSameSpec);
+    delete allOfBrokenSpec.components.schemas.Profile.properties.name;
+    const realBreak = diffOpenApiSpecs(flatSpec, allOfBrokenSpec);
+    assert.equal(realBreak.breakingCount, 1);
+    assert.equal(realBreak.breaking[0].kind, "RESPONSE_PROPERTY_REMOVED");
+    assert.match(realBreak.breaking[0].location, /\.result\.name$/);
+  });
+
   it("builds static HTML, RSS, and JSON Feed from diffs", () => {
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "openapi-watch-test-"));
     try {

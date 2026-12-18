@@ -93,9 +93,49 @@ function normalizeSchemaType(type) {
   return type ? String(type) : "";
 }
 
-function diffSchemaObject(prevSchema, nextSchema, prevRoot, nextRoot, location, changes, mode) {
-  const a = resolveSchema(prevSchema, prevRoot);
-  const b = resolveSchema(nextSchema, nextRoot);
+function resolveEffectiveSchema(schema, rootSpec, visited = new Set(), depth = 0) {
+  if (!schema || typeof schema !== "object" || depth > 10) return schema;
+  const resolved = resolveSchema(schema, rootSpec, new Set(visited));
+  if (!resolved || typeof resolved !== "object") return resolved;
+  if (!Array.isArray(resolved.allOf) || resolved.allOf.length === 0) {
+    return resolved;
+  }
+
+  const mergedProps = resolved.properties && typeof resolved.properties === "object"
+    ? { ...resolved.properties }
+    : {};
+  const mergedReq = new Set(Array.isArray(resolved.required) ? resolved.required : []);
+  let mergedType = resolved.type;
+  let mergedEnum = Array.isArray(resolved.enum) ? resolved.enum : null;
+
+  for (const sub of resolved.allOf) {
+    const nextVisited = new Set(visited);
+    if (typeof resolved.$ref === "string") nextVisited.add(resolved.$ref);
+    const part = resolveEffectiveSchema(sub, rootSpec, nextVisited, depth + 1);
+    if (!part || typeof part !== "object") continue;
+    if (!mergedType && part.type) mergedType = part.type;
+    if (!mergedEnum && Array.isArray(part.enum)) mergedEnum = part.enum;
+    if (part.properties && typeof part.properties === "object") {
+      Object.assign(mergedProps, part.properties);
+    }
+    if (Array.isArray(part.required)) {
+      for (const reqKey of part.required) mergedReq.add(reqKey);
+    }
+  }
+
+  return {
+    ...resolved,
+    ...(mergedType ? { type: mergedType } : {}),
+    ...(mergedEnum ? { enum: mergedEnum } : {}),
+    properties: mergedProps,
+    ...(mergedReq.size > 0 ? { required: [...mergedReq] } : {})
+  };
+}
+
+function diffSchemaObject(prevSchema, nextSchema, prevRoot, nextRoot, location, changes, mode, depth = 0) {
+  if (depth > 12) return;
+  const a = resolveEffectiveSchema(prevSchema, prevRoot);
+  const b = resolveEffectiveSchema(nextSchema, nextRoot);
   if (!a || !b || typeof a !== "object" || typeof b !== "object") return;
 
   const prevType = normalizeSchemaType(a.type);
@@ -144,7 +184,8 @@ function diffSchemaObject(prevSchema, nextSchema, prevRoot, nextRoot, location, 
         nextRoot,
         `${location}.${propName}`,
         changes,
-        mode
+        mode,
+        depth + 1
       );
     }
   }
