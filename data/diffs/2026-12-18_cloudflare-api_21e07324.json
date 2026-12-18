@@ -1,0 +1,1307 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-18T21:00:03.451Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 86,
+  "nonBreakingCount": 20,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/workers/observability/agents/traces",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/workers/observability/agents/traces' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/latest response:200.result.bundle.format",
+      "detail": "Property 'format' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/latest response:200.result.bundle.groups",
+      "detail": "Property 'groups' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/latest response:200.result.bundle.root",
+      "detail": "Property 'root' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/{version_tag} response:200.result.bundle.format",
+      "detail": "Property 'format' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/{version_tag} response:200.result.bundle.groups",
+      "detail": "Property 'groups' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/{version_tag} response:200.result.bundle.root",
+      "detail": "Property 'root' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "POST /feedback/send (header:User-Agent)",
+      "detail": "Parameter 'User-Agent' (header) was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/access/policies/{policy_id}/usage",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/access/policies/{policy_id}/usage' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/script response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/script/{session_id} response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script/{session_id} response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/devices/logs/posture",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/devices/logs/posture' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/devices/physical-devices/{device_id}/posture/check",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/devices/physical-devices/{device_id}/posture/check' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/sessions",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/sessions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/traces' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces/{traceId}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/traces/{traceId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces/{traceId}/events",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/traces/{traceId}/events' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/zerotrust/routes/hostname (query:match_type)",
+      "detail": "Optional parameter 'match_type' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/zerotrust/routes/hostname (query:hostname_suffix)",
+      "detail": "Optional parameter 'hostname_suffix' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/zerotrust/routes/hostname requestBody.match_type",
+      "detail": "Optional/new request property 'match_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/zerotrust/routes/hostname/resolve/{hostname}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/zerotrust/routes/hostname/resolve/{hostname}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/zerotrust/routes/hostname/{hostname_route_id} requestBody.match_type",
+      "detail": "Optional/new request property 'match_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /organizations/{organization_id}/members requestBody.member.policies",
+      "detail": "Optional/new request property 'policies' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/members/{member_id}",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/members/{member_id}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /zones/{zone_id}/environments/{environment_id}/purge_cache",
+      "detail": "New endpoint operation 'DELETE /zones/{zone_id}/environments/{environment_id}/purge_cache' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /zones/{zone_id}/purge_cache",
+      "detail": "New endpoint operation 'DELETE /zones/{zone_id}/purge_cache' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/workers/observability/agents/traces",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/workers/observability/agents/traces' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}' was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "OPERATION_REMOVED",
+      "location": "GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events",
+      "detail": "Endpoint operation 'GET /accounts/{account_id}/workers/observability/agents/traces/{traceId}/events' was removed."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/access/policies/{policy_id}/usage",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/access/policies/{policy_id}/usage' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/script response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-rendering/script/{session_id} response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/browser-run/script/{session_id} response:200.meta",
+      "detail": "Optional/new response property 'meta' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/devices/logs/posture",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/devices/logs/posture' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/devices/physical-devices/{device_id}/posture/check",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/devices/physical-devices/{device_id}/posture/check' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /accounts/{account_id}/move response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/sessions",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/sessions' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/traces' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces/{traceId}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/traces/{traceId}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces/{traceId}/events",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/observability/agents/traces/{traceId}/events' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/organizations response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /accounts/{account_id}/profile response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/zerotrust/routes/hostname (query:match_type)",
+      "detail": "Optional parameter 'match_type' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/zerotrust/routes/hostname (query:hostname_suffix)",
+      "detail": "Optional parameter 'hostname_suffix' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/zerotrust/routes/hostname requestBody.match_type",
+      "detail": "Optional/new request property 'match_type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /accounts/{account_id}/zerotrust/routes/hostname/resolve/{hostname}",
+      "detail": "New endpoint operation 'GET /accounts/{account_id}/zerotrust/routes/hostname/resolve/{hostname}' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/zerotrust/routes/hostname/{hostname_route_id} requestBody.match_type",
+      "detail": "Optional/new request property 'match_type' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/latest response:200.result.bundle.format",
+      "detail": "Property 'format' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/latest response:200.result.bundle.groups",
+      "detail": "Property 'groups' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/latest response:200.result.bundle.root",
+      "detail": "Property 'root' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/{version_tag} response:200.result.bundle.format",
+      "detail": "Property 'format' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/{version_tag} response:200.result.bundle.groups",
+      "detail": "Property 'groups' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /cws/categories/applications/{application_key}/versions/{version_tag} response:200.result.bundle.root",
+      "detail": "Property 'root' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "PARAMETER_REMOVED",
+      "location": "POST /feedback/send (header:User-Agent)",
+      "detail": "Parameter 'User-Agent' (header) was removed."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/accounts response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PUT /organizations/{organization_id}/invites/{member_code} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /organizations/{organization_id}/members requestBody.member.policies",
+      "detail": "Optional/new request property 'policies' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "DELETE /organizations/{organization_id}/members/{member_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/members/{member_id} response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "PUT /organizations/{organization_id}/members/{member_id}",
+      "detail": "New endpoint operation 'PUT /organizations/{organization_id}/members/{member_id}' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /organizations/{organization_id}/members:batchCreate response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /organizations/{organization_id}/profile response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.result_info",
+      "detail": "Property 'result_info' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /tenants/{tenant_id}/accounts response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.errors",
+      "detail": "Property 'errors' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.messages",
+      "detail": "Property 'messages' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.result",
+      "detail": "Property 'result' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /user/tenants response:200.success",
+      "detail": "Property 'success' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /zones/{zone_id}/environments/{environment_id}/purge_cache",
+      "detail": "New endpoint operation 'DELETE /zones/{zone_id}/environments/{environment_id}/purge_cache' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "DELETE /zones/{zone_id}/purge_cache",
+      "detail": "New endpoint operation 'DELETE /zones/{zone_id}/purge_cache' added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-18T21:00:36.595Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "Despite the unchanged 4.0.0 version, the OpenAPI diff reports 86 breaking changes, including removal of three Workers trace operations. Trace list and detail operations appear under a new path, but no replacement for trace events is shown; several account and CWS response fields were also removed from the schema.",
+    "summaryJa": "バージョン表記は 4.0.0 のままですが、OpenAPI 差分では Workers のトレース API 3 操作の削除を含む 86 件の破壊的変更が報告されています。トレースの一覧と詳細は新しいパスに追加されていますが、イベント取得の代替は提示されておらず、アカウント関連 API と CWS のレスポンススキーマからも一部フィールドが削除されています。",
+    "impactedUseCases": [
+      "Workers trace listing, detail, and event retrieval",
+      "Account move, organization listing, and profile retrieval",
+      "CWS application bundle parsing"
+    ],
+    "migrationSteps": [
+      "Switch trace list and detail calls to /accounts/{account_id}/observability/agents/traces and its /{traceId} subpath; verify parameters and response schemas before rollout.",
+      "Confirm a supported replacement for trace event retrieval; if none is available, disable the dependent feature rather than assuming the events path moved.",
+      "Review the full diff, regenerate clients from the updated spec, and test consumers for dependencies on removed account response fields and CWS bundle fields."
+    ],
+    "codeExample": "// Before\nconst tracesUrl = `${base}/accounts/${accountId}/workers/observability/agents/traces`;\n// After (list only; no events replacement implied)\nconst tracesUrl = `${base}/accounts/${accountId}/observability/agents/traces`;\n// After: trace detail\nconst detailUrl = `${tracesUrl}/${encodeURIComponent(traceId)}`;"
+  }
+}

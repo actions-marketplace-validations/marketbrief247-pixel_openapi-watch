@@ -1,0 +1,57 @@
+{
+  "targetId": "grafana-api",
+  "targetName": "Grafana HTTP API",
+  "category": "Observability",
+  "docsUrl": "https://grafana.com/docs/grafana/latest/developers/http_api/",
+  "detectedAt": "2026-12-18T21:00:03.451Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 2,
+  "nonBreakingCount": 0,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_MADE_REQUIRED",
+      "location": "PATCH /library-elements/{library_element_uid} requestBody.kind",
+      "detail": "Existing request property 'kind' became required."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_MADE_REQUIRED",
+      "location": "PATCH /library-elements/{library_element_uid} requestBody.version",
+      "detail": "Existing request property 'version' became required."
+    }
+  ],
+  "nonBreaking": [],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_MADE_REQUIRED",
+      "location": "PATCH /library-elements/{library_element_uid} requestBody.kind",
+      "detail": "Existing request property 'kind' became required."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "REQUEST_PROPERTY_MADE_REQUIRED",
+      "location": "PATCH /library-elements/{library_element_uid} requestBody.version",
+      "detail": "Existing request property 'version' became required."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-18T21:00:29.156Z",
+    "riskLevel": "HIGH",
+    "summaryEn": "PATCH /library-elements/{library_element_uid} now requires both kind and version in the request body, despite the unchanged API version. Requests that omit either field may be rejected.",
+    "summaryJa": "API バージョンは変わっていませんが、PATCH /library-elements/{library_element_uid} のリクエスト本文で kind と version が必須になりました。どちらか一方でも省略すると、更新が拒否される可能性があります。",
+    "impactedUseCases": [
+      "Partial updates that omit kind or version",
+      "Scripts and SDKs that send only modified fields"
+    ],
+    "migrationSteps": [
+      "Read the target library element to obtain its current kind and version.",
+      "Include both values in every PATCH body alongside the fields being updated.",
+      "Update request types and test that every PATCH caller sends both fields."
+    ],
+    "codeExample": "// Before\nawait api.patch(url, { name: newName });\n// After: url is the target library element endpoint\nconst { data: { result: { kind, version } } } = await api.get(url);\nawait api.patch(url, { name: newName, kind, version });"
+  }
+}
