@@ -17,6 +17,20 @@ On its initial automated run (`2026-12-07`), OpenAPI Watch caught a silent break
 - Zero-dependency static site + RSS 2.0 + JSON Feed 1.1 + `sitemap.xml` generator (`src/build-site.mjs`)
 - Need private OpenAPI monitoring or Slack/Discord breaking-change webhooks (Pro $19/mo or $99/yr)? **[Subscribe to OpenAPI Watch Pro](https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8)** or [open a custom monitor request](https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request)
 
+## GitHub Action (CI)
+Catch silent breaking changes in Pull Requests before merging:
+
+```yaml
+- uses: marketbrief247-pixel/openapi-watch@v1
+  with:
+    base-spec: git:origin/main:openapi.json
+    head-spec: openapi.json
+    fail-on-breaking: 'true'
+```
+
+## VS Code / Cursor Extension
+Compare active OpenAPI JSON specs against Git HEAD or inspect daily 22-API breaking changes inside your editor ([`vscode-extension/`](./vscode-extension/)).
+
 ## Commands
 
 ```powershell

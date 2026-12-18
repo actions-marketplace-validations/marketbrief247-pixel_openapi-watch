@@ -5,7 +5,7 @@
   "private": true,
   "description": "Automated OpenAPI & Swagger silent breaking-change monitor and static digest generator.",
   "scripts": {
-    "test": "node --test test/diff.test.mjs",
+    "test": "node --test test/diff.test.mjs test/action.test.mjs",
     "poll": "node src/poll.mjs",
     "build-site": "node src/build-site.mjs"
   }

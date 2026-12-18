@@ -1,0 +1,69 @@
+{
+  "name": "openapi-watch",
+  "displayName": "OpenAPI Watch — Breaking-Change Diff & SaaS API Monitor",
+  "publisher": "marketbrief247-pixel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marketbrief247-pixel/openapi-watch.git"
+  },
+  "homepage": "https://marketbrief247-pixel.github.io/openapi-watch/",
+  "description": "Compare OpenAPI / Swagger specs against Git HEAD or another file to catch silent breaking changes, plus browse daily breaking-change alerts across 22 major SaaS APIs.",
+  "version": "0.1.0",
+  "icon": "icon.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0",
+    "node": ">=20.0.0"
+  },
+  "categories": [
+    "Linters",
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "openapi",
+    "swagger",
+    "api",
+    "breaking-changes",
+    "diff",
+    "rest",
+    "oas"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test test/diff-ext.test.js"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "openapiWatch.openDashboard",
+        "title": "OpenAPI Watch: Open Breaking-Change Dashboard"
+      },
+      {
+        "command": "openapiWatch.diffCurrentVsGitHead",
+        "title": "OpenAPI Watch: Diff Active Spec vs Git HEAD"
+      },
+      {
+        "command": "openapiWatch.diffTwoSpecs",
+        "title": "OpenAPI Watch: Compare Two OpenAPI JSON Specs"
+      },
+      {
+        "command": "openapiWatch.refreshFeed",
+        "title": "OpenAPI Watch: Refresh Live 22-API Breaking Feed"
+      }
+    ],
+    "configuration": {
+      "title": "OpenAPI Watch",
+      "properties": {
+        "openapiWatch.autoRefreshFeed": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically refresh the daily public 22-API breaking-change feed on startup."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+name: 'OpenAPI Watch — Breaking-Change Diff Guard'
+description: 'Detect silent breaking changes (removed operations, parameters, properties, narrowed enums) in OpenAPI & Swagger specs during CI and PRs.'
+author: 'marketbrief247-pixel'
+branding:
+  icon: 'shield'
+  color: 'blue'
+inputs:
+  base-spec:
+    description: 'Base OpenAPI/Swagger JSON spec: local file path, http(s):// URL, or git:<ref>:<path> (e.g. git:origin/main:openapi.json).'
+    required: true
+  head-spec:
+    description: 'Head OpenAPI/Swagger JSON spec: local file path or http(s):// URL.'
+    required: true
+  fail-on-breaking:
+    description: 'Fail the workflow (exit code 1) when breaking changes are detected.'
+    required: false
+    default: 'true'
+  api-name:
+    description: 'Display name for the API in annotations and job summaries.'
+    required: false
+    default: 'OpenAPI Spec'
+outputs:
+  breaking_count:
+    description: 'Total number of detected breaking changes.'
+  non_breaking_count:
+    description: 'Total number of detected non-breaking additions.'
+  summary_json:
+    description: 'Compact JSON summary of versions, counts, and changes.'
+runs:
+  using: 'node20'
+  main: 'src/action.mjs'
