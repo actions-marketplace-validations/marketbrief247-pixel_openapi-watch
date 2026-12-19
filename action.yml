@@ -1,5 +1,5 @@
 name: 'OpenAPI Watch — Breaking-Change Diff Guard'
-description: 'Detect silent breaking changes (removed operations, parameters, properties, narrowed enums) in OpenAPI & Swagger specs during CI and PRs.'
+description: 'Detect silent breaking changes (removed endpoints, params, properties, enums) in OpenAPI specs.'
 author: 'marketbrief247-pixel'
 branding:
   icon: 'shield'
