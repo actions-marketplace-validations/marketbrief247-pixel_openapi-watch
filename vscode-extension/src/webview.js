@@ -44,6 +44,11 @@ function renderDashboardHtml({ lastDiff = null, feedItems = [], feedUpdatedAt = 
     </tr>`;
   }).join("");
 
+  const proHeadline =
+    lastDiff && lastDiff.breakingCount > 0
+      ? `Detected ${lastDiff.breakingCount} Breaking Change(s) — Automate Alerts with Pro ($19/mo or $99/yr)`
+      : "OpenAPI Watch Pro ($19/mo or $99/yr)";
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -99,7 +104,7 @@ function renderDashboardHtml({ lastDiff = null, feedItems = [], feedUpdatedAt = 
 
   <div class="cta-box">
     <div>
-      <strong>OpenAPI Watch Pro ($19/mo or $99/yr)</strong>
+      <strong>${proHeadline}</strong>
       <div class="muted">Monitor custom private/public OpenAPI URLs with Slack/Discord breaking-change alerts &amp; 90-day audit history.</div>
     </div>
     <button id="btnPro">Subscribe to Pro ($19/mo)</button>
