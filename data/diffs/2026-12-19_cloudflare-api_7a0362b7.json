@@ -1,0 +1,52 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-19T21:00:02.901Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 3,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/create (query:dry_run)",
+      "detail": "Optional parameter 'dry_run' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} (query:dry_run)",
+      "detail": "Optional parameter 'dry_run' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} (query:dry_run)",
+      "detail": "Optional parameter 'dry_run' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/create (query:dry_run)",
+      "detail": "Optional parameter 'dry_run' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "PATCH /accounts/{account_id}/cloudforce-one/events/queries/{query_id} (query:dry_run)",
+      "detail": "Optional parameter 'dry_run' (query) added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "POST /accounts/{account_id}/cloudforce-one/events/queries/{query_id} (query:dry_run)",
+      "detail": "Optional parameter 'dry_run' (query) added."
+    }
+  ]
+}

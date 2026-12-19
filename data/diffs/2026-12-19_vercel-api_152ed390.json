@@ -1,0 +1,628 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-19T21:00:02.901Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 51,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/capabilities",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/capabilities' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/stat",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/stat' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/list",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/list' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/read",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/read' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/flush",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/flush' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/write",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/write' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/import",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/import' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/rm",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/rm' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/rename",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/rename' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/batch",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/export",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/export' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.billingState",
+      "detail": "Optional/new response property 'billingState' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.createdAt",
+      "detail": "Optional/new response property 'createdAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.id",
+      "detail": "Optional/new response property 'id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.inactiveDeletesAt",
+      "detail": "Optional/new response property 'inactiveDeletesAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.locked",
+      "detail": "Optional/new response property 'locked' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.lockedUpdatedAt",
+      "detail": "Optional/new response property 'lockedUpdatedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.lockedUpdatedBy",
+      "detail": "Optional/new response property 'lockedUpdatedBy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.name",
+      "detail": "Optional/new response property 'name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.ownerId",
+      "detail": "Optional/new response property 'ownerId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.type",
+      "detail": "Optional/new response property 'type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.updatedAt",
+      "detail": "Optional/new response property 'updatedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.billingState",
+      "detail": "Optional/new response property 'billingState' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.createdAt",
+      "detail": "Optional/new response property 'createdAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.id",
+      "detail": "Optional/new response property 'id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.inactiveDeletesAt",
+      "detail": "Optional/new response property 'inactiveDeletesAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.locked",
+      "detail": "Optional/new response property 'locked' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.lockedUpdatedAt",
+      "detail": "Optional/new response property 'lockedUpdatedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.lockedUpdatedBy",
+      "detail": "Optional/new response property 'lockedUpdatedBy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.name",
+      "detail": "Optional/new response property 'name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.ownerId",
+      "detail": "Optional/new response property 'ownerId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.type",
+      "detail": "Optional/new response property 'type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.updatedAt",
+      "detail": "Optional/new response property 'updatedAt' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/capabilities",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/capabilities' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/stat",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/stat' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/list",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/list' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/read",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/read' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/flush",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/flush' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/write",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/write' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/import",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/import' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/rm",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/rm' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/rename",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/rename' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/drives/{name}/fs/batch",
+      "detail": "New endpoint operation 'POST /v1/drives/{name}/fs/batch' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /v1/drives/{name}/fs/export",
+      "detail": "New endpoint operation 'GET /v1/drives/{name}/fs/export' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v11/projects response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v9/projects/{idOrName} response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v9/projects/{idOrName} response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "DELETE /v1/projects/{idOrName}/avatar response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.aiGatewayInferenceHooks",
+      "detail": "Optional/new response property 'aiGatewayInferenceHooks' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.postgresDatabase",
+      "detail": "Optional/new response property 'postgresDatabase' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/projects/{projectId}/microfrontends response:200.permissions.postgresDatabasePreview",
+      "detail": "Optional/new response property 'postgresDatabasePreview' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.billingState",
+      "detail": "Optional/new response property 'billingState' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.createdAt",
+      "detail": "Optional/new response property 'createdAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.id",
+      "detail": "Optional/new response property 'id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.inactiveDeletesAt",
+      "detail": "Optional/new response property 'inactiveDeletesAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.locked",
+      "detail": "Optional/new response property 'locked' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.lockedUpdatedAt",
+      "detail": "Optional/new response property 'lockedUpdatedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.lockedUpdatedBy",
+      "detail": "Optional/new response property 'lockedUpdatedBy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.name",
+      "detail": "Optional/new response property 'name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.ownerId",
+      "detail": "Optional/new response property 'ownerId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.type",
+      "detail": "Optional/new response property 'type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /storage/stores/{id} response:200.store.updatedAt",
+      "detail": "Optional/new response property 'updatedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.billingState",
+      "detail": "Optional/new response property 'billingState' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.createdAt",
+      "detail": "Optional/new response property 'createdAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.id",
+      "detail": "Optional/new response property 'id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.inactiveDeletesAt",
+      "detail": "Optional/new response property 'inactiveDeletesAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.locked",
+      "detail": "Optional/new response property 'locked' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.lockedUpdatedAt",
+      "detail": "Optional/new response property 'lockedUpdatedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.lockedUpdatedBy",
+      "detail": "Optional/new response property 'lockedUpdatedBy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.name",
+      "detail": "Optional/new response property 'name' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.ownerId",
+      "detail": "Optional/new response property 'ownerId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.type",
+      "detail": "Optional/new response property 'type' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /storage/stores/blob response:200.store.updatedAt",
+      "detail": "Optional/new response property 'updatedAt' added."
+    }
+  ]
+}
