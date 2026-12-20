@@ -107,7 +107,7 @@ function renderDashboardHtml({ lastDiff = null, feedItems = [], feedUpdatedAt = 
       <strong>${proHeadline}</strong>
       <div class="muted">Monitor custom private/public OpenAPI URLs with Slack/Discord breaking-change alerts &amp; 90-day audit history.</div>
     </div>
-    <button id="btnPro">Subscribe to Pro ($19/mo)</button>
+    <button id="btnPro">Upgrade to Pro ($19/mo · $99/yr)</button>
   </div>
 
   <h2>Local Spec Breaking-Change Diff</h2>
