@@ -8,7 +8,7 @@
   },
   "homepage": "https://marketbrief247-pixel.github.io/openapi-watch/",
   "description": "Compare OpenAPI / Swagger specs against Git HEAD or another file to catch silent breaking changes, plus browse daily breaking-change alerts across 22 major SaaS APIs.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "icon": "icon.png",
   "license": "MIT",
   "engines": {
