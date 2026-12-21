@@ -1,0 +1,28 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-21T21:00:02.941Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 1,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces (query:conversation_id)",
+      "detail": "Optional parameter 'conversation_id' (query) added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_PARAMETER_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces (query:conversation_id)",
+      "detail": "Optional parameter 'conversation_id' (query) added."
+    }
+  ]
+}

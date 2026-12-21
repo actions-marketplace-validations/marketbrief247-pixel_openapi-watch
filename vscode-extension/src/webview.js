@@ -106,6 +106,7 @@ function renderDashboardHtml({ lastDiff = null, feedItems = [], feedUpdatedAt = 
     <div>
       <strong>${proHeadline}</strong>
       <div class="muted">Monitor custom private/public OpenAPI URLs with Slack/Discord breaking-change alerts &amp; 90-day audit history.</div>
+      <div class="muted" style="margin-top:4px;"><strong>2-min setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Send OpenAPI URL + webhook · 3) Alerts live within 24h.</div>
     </div>
     <button id="btnPro">Upgrade to Pro ($19/mo · $99/yr)</button>
   </div>
