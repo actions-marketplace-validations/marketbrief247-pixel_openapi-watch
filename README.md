@@ -1,8 +1,14 @@
 # OpenAPI Watch (`openapi-watch`)
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/marketbrief247-pixel.openapi-watch?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.openapi-watch)
+[![Open VSX Version](https://img.shields.io/open-vsx/v/marketbrief247-pixel/openapi-watch?label=Open%20VSX)](https://open-vsx.org/extension/marketbrief247-pixel/openapi-watch)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Action%20v1.0.0-blue)](https://github.com/marketplace/actions/openapi-watch-breaking-change-diff-guard)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **Live Digest**: https://marketbrief247-pixel.github.io/openapi-watch/  
 **RSS Feed**: https://marketbrief247-pixel.github.io/openapi-watch/rss.xml  
-**JSON Feed**: https://marketbrief247-pixel.github.io/openapi-watch/feed.json
+**JSON Feed**: https://marketbrief247-pixel.github.io/openapi-watch/feed.json  
+**IDE Extension**: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.openapi-watch) · [Open VSX (Cursor / Windsurf)](https://open-vsx.org/extension/marketbrief247-pixel/openapi-watch)
 
 Automated daily OpenAPI / Swagger structural diff monitor tracking **22 major public APIs (11,300+ endpoints)** — Stripe, GitHub REST, Cloudflare, Vercel, Slack, Discord, Jira, Confluence, Twilio, Supabase, Sentry, Grafana, PagerDuty, Kubernetes, Square, CircleCI, Mailchimp, Box, and OpenAI — catching silent breaking changes before production breaks.
 

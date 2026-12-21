@@ -58,6 +58,7 @@ describe("OpenAPI Watch VS Code Extension", () => {
     assert.match(html, /Content-Security-Policy/);
     assert.match(html, /OPERATION_REMOVED/);
     assert.match(html, /Detected 2 Breaking Change\(s\) — Automate Alerts with Pro \(\$19\/mo or \$99\/yr\)/);
+    assert.match(html, /Upgrade to Pro \(\$19\/mo · \$99\/yr\)/);
     assert.match(html, /buy\.polar\.sh/);
 
     const idleHtml = renderDashboardHtml({ lastDiff: null, feedItems: [] });
