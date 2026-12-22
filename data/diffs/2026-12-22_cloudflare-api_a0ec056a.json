@@ -1,0 +1,40 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-22T21:00:02.247Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/mtls_certificates requestBody.geo_key_policy",
+      "detail": "Optional/new request property 'geo_key_policy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces/{traceId} response:200.result.cachedInputTokens",
+      "detail": "Optional/new response property 'cachedInputTokens' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/mtls_certificates requestBody.geo_key_policy",
+      "detail": "Optional/new request property 'geo_key_policy' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/observability/agents/traces/{traceId} response:200.result.cachedInputTokens",
+      "detail": "Optional/new response property 'cachedInputTokens' added."
+    }
+  ]
+}

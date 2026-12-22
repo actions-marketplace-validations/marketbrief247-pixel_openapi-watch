@@ -1,0 +1,40 @@
+{
+  "targetId": "pagerduty-api",
+  "targetName": "PagerDuty REST API v2",
+  "category": "Incident Ops",
+  "docsUrl": "https://developer.pagerduty.com/api-reference/",
+  "detectedAt": "2026-12-22T21:00:02.247Z",
+  "prevVersion": "2.0.0",
+  "nextVersion": "2.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /incidents/{id}/review/ai_draft",
+      "detail": "New endpoint operation 'POST /incidents/{id}/review/ai_draft' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /incidents/{id}/review/ai_draft/{draft_id}",
+      "detail": "New endpoint operation 'GET /incidents/{id}/review/ai_draft/{draft_id}' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /incidents/{id}/review/ai_draft",
+      "detail": "New endpoint operation 'POST /incidents/{id}/review/ai_draft' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "GET /incidents/{id}/review/ai_draft/{draft_id}",
+      "detail": "New endpoint operation 'GET /incidents/{id}/review/ai_draft/{draft_id}' added."
+    }
+  ]
+}
