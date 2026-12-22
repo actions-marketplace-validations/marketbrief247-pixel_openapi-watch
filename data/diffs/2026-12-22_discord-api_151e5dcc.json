@@ -1,0 +1,239 @@
+{
+  "targetId": "discord-api",
+  "targetName": "Discord HTTP API",
+  "category": "Messaging",
+  "docsUrl": "https://discord.com/developers/docs/intro",
+  "detectedAt": "2026-12-22T21:00:02.247Z",
+  "prevVersion": "10",
+  "nextVersion": "10",
+  "breakingCount": 7,
+  "nonBreakingCount": 10,
+  "breaking": [
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /applications/@me response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PATCH /applications/@me response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /applications/{application_id} response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PATCH /applications/{application_id} response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /applications/{application_id}/attachment response:200.attachment.application.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /oauth2/@me response:200.application.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /oauth2/applications/@me response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    }
+  ],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /channels/{channel_id}/messages response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /channels/{channel_id}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /channels/{channel_id}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /channels/{channel_id}/messages/{message_id}/crosspost response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /channels/{channel_id}/polls/{message_id}/expire response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /webhooks/{webhook_id}/{webhook_token} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /webhooks/{webhook_id}/{webhook_token}/messages/@original response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /webhooks/{webhook_id}/{webhook_token}/messages/@original response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /webhooks/{webhook_id}/{webhook_token}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /webhooks/{webhook_id}/{webhook_token}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /applications/@me response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PATCH /applications/@me response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /applications/{application_id} response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "PATCH /applications/{application_id} response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "POST /applications/{application_id}/attachment response:200.attachment.application.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /channels/{channel_id}/messages response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /channels/{channel_id}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /channels/{channel_id}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /channels/{channel_id}/messages/{message_id}/crosspost response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /channels/{channel_id}/polls/{message_id}/expire response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /oauth2/@me response:200.application.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "BREAKING",
+      "kind": "RESPONSE_PROPERTY_REMOVED",
+      "location": "GET /oauth2/applications/@me response:200.vibegrations_project_id",
+      "detail": "Property 'vibegrations_project_id' was removed from response schema."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /webhooks/{webhook_id}/{webhook_token} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /webhooks/{webhook_id}/{webhook_token}/messages/@original response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /webhooks/{webhook_id}/{webhook_token}/messages/@original response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /webhooks/{webhook_id}/{webhook_token}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /webhooks/{webhook_id}/{webhook_token}/messages/{message_id} response:200.application.conjure_project_id",
+      "detail": "Optional/new response property 'conjure_project_id' added."
+    }
+  ],
+  "aiAnalysis": {
+    "model": "gpt-6.2-sol",
+    "analyzedAt": "2026-12-22T21:00:25.402Z",
+    "riskLevel": "MEDIUM",
+    "summaryEn": "Discord API v10 removes vibegrations_project_id from seven application, attachment, and OAuth2 response schemas, which can break clients that require the field. The optional conjure_project_id added to message and webhook responses is not a documented replacement.",
+    "summaryJa": "Discord API v10では、アプリケーション、添付ファイル、OAuth2の計7つのレスポンススキーマからvibegrations_project_idが削除され、このフィールドを必須とするクライアントに影響します。メッセージやWebhookのレスポンスに追加された任意フィールドconjure_project_idは、代替として明記されていません。",
+    "impactedUseCases": [
+      "Application settings reads and updates",
+      "Attachment application metadata parsing",
+      "OAuth2 application lookup and project mapping"
+    ],
+    "migrationSteps": [
+      "Regenerate client types and update validators to accept affected responses without vibegrations_project_id.",
+      "If your workflow still needs a project ID, use a trusted app-owned mapping keyed by application ID and handle missing mappings explicitly.",
+      "Test all seven affected responses with the field absent, including nested application objects."
+    ],
+    "codeExample": "// Before: app is the application object from the response\nconst projectId = app.vibegrations_project_id;\n\n// After: use your own application-to-project mapping\nconst projectId = projectIdsByApplicationId.get(app.id);\nif (projectId == null) return showUnlinkedApplication();"
+  }
+}

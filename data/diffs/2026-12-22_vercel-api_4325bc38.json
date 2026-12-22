@@ -1,0 +1,76 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-22T21:00:02.247Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 5,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v12/deployments/{id}/cancel response:200.integrations.envVarWarning",
+      "detail": "Optional/new response property 'envVarWarning' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/integrations/resources/{resource}/token",
+      "detail": "New endpoint operation 'POST /v1/integrations/resources/{resource}/token' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/storage/stores/integration/direct response:200.store.product.integration.oidcResourceTokens",
+      "detail": "Optional/new response property 'oidcResourceTokens' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/cancel",
+      "detail": "New endpoint operation 'POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/cancel' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/stop",
+      "detail": "New endpoint operation 'POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/stop' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v12/deployments/{id}/cancel response:200.integrations.envVarWarning",
+      "detail": "Optional/new response property 'envVarWarning' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/integrations/resources/{resource}/token",
+      "detail": "New endpoint operation 'POST /v1/integrations/resources/{resource}/token' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/storage/stores/integration/direct response:200.store.product.integration.oidcResourceTokens",
+      "detail": "Optional/new response property 'oidcResourceTokens' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/cancel",
+      "detail": "New endpoint operation 'POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/cancel' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPERATION_ADDED",
+      "location": "POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/stop",
+      "detail": "New endpoint operation 'POST /v1/vercel-ci/invocations/{invocationId}/attempts/{attempt}/stop' added."
+    }
+  ]
+}

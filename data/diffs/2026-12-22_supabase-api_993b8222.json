@@ -1,0 +1,64 @@
+{
+  "targetId": "supabase-api",
+  "targetName": "Supabase Management API",
+  "category": "Database",
+  "docsUrl": "https://supabase.com/docs/reference/api/introduction",
+  "detectedAt": "2026-12-22T21:00:02.247Z",
+  "prevVersion": "1.0.0",
+  "nextVersion": "1.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 4,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/branches/{branch_id_or_ref} response:200.region",
+      "detail": "Optional/new response property 'region' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/branches/{branch_id_or_ref} response:200.region",
+      "detail": "Optional/new response property 'region' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{ref}/branches response:201.region",
+      "detail": "Optional/new response property 'region' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/projects/{ref}/branches/{name} response:200.region",
+      "detail": "Optional/new response property 'region' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/branches/{branch_id_or_ref} response:200.region",
+      "detail": "Optional/new response property 'region' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /v1/branches/{branch_id_or_ref} response:200.region",
+      "detail": "Optional/new response property 'region' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/projects/{ref}/branches response:201.region",
+      "detail": "Optional/new response property 'region' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/projects/{ref}/branches/{name} response:200.region",
+      "detail": "Optional/new response property 'region' added."
+    }
+  ]
+}
