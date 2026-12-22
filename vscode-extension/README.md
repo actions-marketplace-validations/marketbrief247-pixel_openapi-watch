@@ -22,8 +22,8 @@ Compare OpenAPI 3.x / Swagger 2.0 JSON specs against **Git HEAD** or another spe
 
 ## OpenAPI Watch Pro ($19/mo or $99/yr — Save 56% Annually)
 Monitor your custom private or vendor OpenAPI URLs automatically with instant Slack/Discord alerts and 90-day audit history:
-- **[Upgrade to OpenAPI Watch Pro ($19/mo or $99/yr)](https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8)**
-- [Request a custom API monitor or onboarding](https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request)
+- **[Upgrade to OpenAPI Watch Pro ($19/mo or $99/yr)](https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8)** (cancel anytime)
+- **2-min setup after checkout**: pay on Polar.sh, submit your OpenAPI URL + Slack/Discord webhook via [Custom API Alert Request](https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request), and automated alerts go live within 24h.
 
 ## License
 MIT — see [LICENSE](./LICENSE).

@@ -10,7 +10,7 @@
 **JSON Feed**: https://marketbrief247-pixel.github.io/openapi-watch/feed.json  
 **IDE Extension**: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.openapi-watch) · [Open VSX (Cursor / Windsurf)](https://open-vsx.org/extension/marketbrief247-pixel/openapi-watch)
 
-Automated daily OpenAPI / Swagger structural diff monitor tracking **22 major public APIs (11,300+ endpoints)** — Stripe, GitHub REST, Cloudflare, Vercel, Slack, Discord, Jira, Confluence, Twilio, Supabase, Sentry, Grafana, PagerDuty, Kubernetes, Square, CircleCI, Mailchimp, Box, and OpenAI — catching silent breaking changes before production breaks.
+Automated daily OpenAPI / Swagger structural diff monitor tracking **22 major public APIs (11,500+ endpoints)** — Stripe, GitHub REST, Cloudflare, Vercel, Slack, Discord, Jira, Confluence, Twilio, Supabase, Sentry, Grafana, PagerDuty, Kubernetes, Square, CircleCI, Mailchimp, Box, and OpenAI — catching silent breaking changes before production breaks.
 
 ## Real Example Caught Automatically
 On its initial automated run (`2026-12-07`), OpenAPI Watch caught a silent breaking change in Cloudflare's spec (`v4.0.0 -> v4.0.0`, no version bump):
