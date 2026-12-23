@@ -1,0 +1,52 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-23T21:00:02.066Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 3,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/installations/{integrationConfigurationId}/resources/{resourceId} response:200.callerClaims",
+      "detail": "Optional/new response property 'callerClaims' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /v1/installations/{integrationConfigurationId}/resources/{resourceId} requestBody.callerClaims",
+      "detail": "Optional/new request property 'callerClaims' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /v1/installations/{integrationConfigurationId}/resources/{resourceId} requestBody.callerClaims",
+      "detail": "Optional/new request property 'callerClaims' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v1/installations/{integrationConfigurationId}/resources/{resourceId} response:200.callerClaims",
+      "detail": "Optional/new response property 'callerClaims' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /v1/installations/{integrationConfigurationId}/resources/{resourceId} requestBody.callerClaims",
+      "detail": "Optional/new request property 'callerClaims' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /v1/installations/{integrationConfigurationId}/resources/{resourceId} requestBody.callerClaims",
+      "detail": "Optional/new request property 'callerClaims' added."
+    }
+  ]
+}
