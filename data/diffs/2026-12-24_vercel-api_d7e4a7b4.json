@@ -1,0 +1,52 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-24T21:00:02.104Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 3,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/organizations/{organizationId}/teams response:200.dsyncExitStartedAt",
+      "detail": "Optional/new response property 'dsyncExitStartedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync requestBody.replaceLocalDirectory",
+      "detail": "Optional/new request property 'replaceLocalDirectory' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync response:200.dsyncExitStartedAt",
+      "detail": "Optional/new response property 'dsyncExitStartedAt' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v1/organizations/{organizationId}/teams response:200.dsyncExitStartedAt",
+      "detail": "Optional/new response property 'dsyncExitStartedAt' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync requestBody.replaceLocalDirectory",
+      "detail": "Optional/new request property 'replaceLocalDirectory' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /v1/organizations/{organizationId}/teams/{targetTeamId}/dsync response:200.dsyncExitStartedAt",
+      "detail": "Optional/new response property 'dsyncExitStartedAt' added."
+    }
+  ]
+}
