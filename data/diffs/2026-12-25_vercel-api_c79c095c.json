@@ -1,0 +1,40 @@
+{
+  "targetId": "vercel-api",
+  "targetName": "Vercel REST API",
+  "category": "Cloud & Hosting",
+  "docsUrl": "https://vercel.com/docs/rest-api",
+  "detectedAt": "2026-12-25T21:00:02.080Z",
+  "prevVersion": "0.0.1",
+  "nextVersion": "0.0.1",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v3/user/tokens response:200.token.organizationId",
+      "detail": "Optional/new response property 'organizationId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v5/user/tokens/{tokenId} response:200.token.organizationId",
+      "detail": "Optional/new response property 'organizationId' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /v3/user/tokens response:200.token.organizationId",
+      "detail": "Optional/new response property 'organizationId' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /v5/user/tokens/{tokenId} response:200.token.organizationId",
+      "detail": "Optional/new response property 'organizationId' added."
+    }
+  ]
+}
