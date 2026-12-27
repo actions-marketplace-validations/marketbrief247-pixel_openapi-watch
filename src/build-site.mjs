@@ -238,13 +238,14 @@ export function buildSite(options = {}) {
         <div class="sub">Included immediately: up to 10 private/vendor OpenAPI URLs, instant Slack/Discord breaking-change webhooks, full AI migration code patches, and 90-day audit history.</div>
         <ol class="sub" style="margin:8px 0 0 18px;padding:0;">
           <li>Checkout via Polar.sh (cancel anytime, VAT handled automatically).</li>
-          <li>Submit your OpenAPI URL(s) + Slack/Discord webhook via the onboarding link.</li>
+          <li>Send your private OpenAPI URL(s) + Slack/Discord webhook via <a href="mailto:marketbrief247@gmail.com?subject=OpenAPI%20Watch%20Pro%20Onboarding&amp;body=Polar%20Order%20Email%3A%20%0AOpenAPI%20URL(s)%3A%20%0ASlack%20or%20Discord%20Webhook%20URL%20(kept%20private)%3A%20">private email</a> (never post secret webhooks in public issues).</li>
           <li>Daily AST breaking-change alerts &amp; migration patches go live within 24h.</li>
         </ol>
       </div>
       <div class="cta-actions">
         <a class="cta-btn" href="https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8" rel="noopener noreferrer">Subscribe to Pro ($19/mo or $99/yr)</a>
-        <a class="cta-btn-secondary" href="https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request" rel="noopener noreferrer">2-Min Onboarding Form</a>
+        <a class="cta-btn-secondary" href="mailto:marketbrief247@gmail.com?subject=OpenAPI%20Watch%20Pro%20Onboarding&amp;body=Polar%20Order%20Email%3A%20%0AOpenAPI%20URL(s)%3A%20%0ASlack%20or%20Discord%20Webhook%20URL%20(kept%20private)%3A%20">Private Email Setup</a>
+        <a class="cta-btn-secondary" href="https://github.com/marketbrief247-pixel/openapi-watch/issues/new?title=Custom+API+Alert+Request" rel="noopener noreferrer">Public Request Form</a>
       </div>
     </section>
 

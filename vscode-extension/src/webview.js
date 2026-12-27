@@ -1,4 +1,6 @@
 const PRO_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_EFBV7sfR2NgpfTnptbOss4zg38AHsuC1gslO01A4GO8";
+const PRIVATE_ONBOARDING_MAILTO =
+  "mailto:marketbrief247@gmail.com?subject=OpenAPI%20Watch%20Pro%20Onboarding&body=Polar%20Order%20Email%3A%20%0AOpenAPI%20URL(s)%3A%20%0ASlack%20or%20Discord%20Webhook%20URL%20(kept%20private)%3A%20";
 
 function escapeHtml(str) {
   return String(str ?? "")
@@ -106,9 +108,12 @@ function renderDashboardHtml({ lastDiff = null, feedItems = [], feedUpdatedAt = 
     <div>
       <strong>${proHeadline}</strong>
       <div class="muted">Monitor custom private/public OpenAPI URLs with Slack/Discord breaking-change alerts &amp; 90-day audit history.</div>
-      <div class="muted" style="margin-top:4px;"><strong>2-min setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Send OpenAPI URL + webhook · 3) Alerts live within 24h.</div>
+      <div class="muted" style="margin-top:4px;"><strong>2-min private setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Send OpenAPI URL + webhook via private email (never post webhooks publicly) · 3) Alerts live within 24h.</div>
     </div>
-    <button id="btnPro">Upgrade to Pro ($19/mo · $99/yr)</button>
+    <div class="actions">
+      <button id="btnPro">Upgrade to Pro ($19/mo · $99/yr)</button>
+      <button id="btnPrivateOnboard" class="secondary">Private Email Setup</button>
+    </div>
   </div>
 
   <h2>Local Spec Breaking-Change Diff</h2>
@@ -131,6 +136,7 @@ function renderDashboardHtml({ lastDiff = null, feedItems = [], feedUpdatedAt = 
     document.getElementById("btnRefresh").addEventListener("click", () => vscode.postMessage({ command: "refreshFeed" }));
     document.getElementById("btnAction").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://github.com/marketbrief247-pixel/openapi-watch#github-action-ci" }));
     document.getElementById("btnPro").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "${PRO_CHECKOUT_URL}" }));
+    document.getElementById("btnPrivateOnboard").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "${PRIVATE_ONBOARDING_MAILTO}" }));
     document.querySelectorAll(".open-ext").forEach((btn) => {
       btn.addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: btn.dataset.url }));
     });
