@@ -1,0 +1,100 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-28T21:00:02.765Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 7,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/hyperdrive/configs response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} requestBody.startup_options",
+      "detail": "Optional/new request property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} requestBody.startup_options",
+      "detail": "Optional/new request property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}/restart response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/hyperdrive/configs response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "GET /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} requestBody.startup_options",
+      "detail": "Optional/new request property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PATCH /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} requestBody.startup_options",
+      "detail": "Optional/new request property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id} response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "RESPONSE_PROPERTY_ADDED",
+      "location": "POST /accounts/{account_id}/hyperdrive/configs/{hyperdrive_id}/restart response:200.result.startup_options",
+      "detail": "Optional/new response property 'startup_options' added."
+    }
+  ]
+}
