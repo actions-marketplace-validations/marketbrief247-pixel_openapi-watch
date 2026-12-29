@@ -1,0 +1,40 @@
+{
+  "targetId": "cloudflare-api",
+  "targetName": "Cloudflare API",
+  "category": "Infrastructure",
+  "docsUrl": "https://developers.cloudflare.com/api/",
+  "detectedAt": "2026-12-29T21:00:02.764Z",
+  "prevVersion": "4.0.0",
+  "nextVersion": "4.0.0",
+  "breakingCount": 0,
+  "nonBreakingCount": 2,
+  "breaking": [],
+  "nonBreaking": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role.role_arn",
+      "detail": "Optional/new request property 'role_arn' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role.sts_region",
+      "detail": "Optional/new request property 'sts_region' added."
+    }
+  ],
+  "changes": [
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role.role_arn",
+      "detail": "Optional/new request property 'role_arn' added."
+    },
+    {
+      "severity": "NON_BREAKING",
+      "kind": "OPTIONAL_REQUEST_PROPERTY_ADDED",
+      "location": "PUT /accounts/{account_id}/ai-gateway/gateways/{gateway_id}/provider_configs/{id} requestBody.aws_role.sts_region",
+      "detail": "Optional/new request property 'sts_region' added."
+    }
+  ]
+}
